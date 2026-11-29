@@ -6,6 +6,7 @@
   "level": "Beginner",
   "tagline": "Solving problems by searching instead of learning from data: route finding, local search, constraint solving, game trees and logic, the methods behind puzzle solvers and game bots.",
   "intro": "Learn the search side of AI: BFS, Dijkstra, A*, local search, constraint solving, minimax and Monte Carlo tree search, from free videos. It is the part of the field that solves problems by searching rather than by learning from data, so no machine learning is needed, but you should be comfortable with Python lists, dictionaries and recursive functions. You start with graph search and heuristics, then local search with hill climbing, simulated annealing and genetic algorithms, followed by constraint satisfaction, arc consistency and a backtracking Sudoku solver. It finishes with game playing and a lecture on propositional logic. Afterwards you can write maze solvers, puzzle solvers and simple game bots.",
+  "description": "Learn the search side of AI: BFS, Dijkstra, A*, local search, constraint solving, minimax and Monte Carlo tree search, from free videos.",
   "prereqs": "Python & Math for AI (the Python part), plus comfort with lists, dictionaries and recursive functions. No machine learning needed.",
   "steps": [
     {

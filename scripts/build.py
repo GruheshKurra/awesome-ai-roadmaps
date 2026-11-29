@@ -62,8 +62,9 @@ def load():
             errors.append(f"{r['slug']}: level must be one of {LEVELS}")
         if "intro" in r and not 60 <= len(r["intro"].split()) <= 120:
             errors.append(f"{r['slug']}: intro must be 60-120 words")
-        if "intro" in r and len(intro_summary(r["intro"])) > 160:
-            errors.append(f"{r['slug']}: intro's first sentence must be at most 160 characters")
+        if "intro" in r and "description" not in r:
+            errors.append(f"{r['slug']}: a roadmap with an intro needs a description")
+        errors += [f"{r['slug']}: {e}" for e in prose_errors(r)]
         if not 6 <= len(r.get("steps", [])) <= 16:
             errors.append(f"{r['slug']}: expected 6-16 steps")
         for step in r.get("steps", []):
@@ -150,14 +151,25 @@ def recent(roadmaps, limit=3):
     return sorted(roadmaps, key=lambda r: (r["added"], r["order"]), reverse=True)[:limit]
 
 
+def prose_errors(r):
+    """Intros and descriptions are plain sentences: no links, HTML, or Markdown syntax."""
+    errors = []
+    for key in ("intro", "description"):
+        if key not in r:
+            continue
+        text = r[key]
+        if not isinstance(text, str) or not re.match(r"[A-Za-z]", text):
+            errors.append(f"{key} must start with a letter")
+        elif key == "description" and not (50 <= len(text) <= 160 and text.endswith(".") and text.splitlines() == [text]):
+            errors.append("description must be one line of 50-160 characters ending with a full stop")
+        elif re.search(r"[<>`\\#|~_\[\]]|\*\*|://|@|www\.", text, re.I):
+            errors.append(f"{key} must be plain prose without links, HTML or Markdown symbols")
+    return errors
+
+
 def short_date(iso):
     day = datetime.date.fromisoformat(iso)
     return f"{day:%b} {day.day}"
-
-
-def intro_summary(text):
-    """The intro's first sentence, used as the search description."""
-    return " ".join(text.split()).split(". ")[0].rstrip(".") + "."
 
 
 def md_cell(text):
@@ -465,9 +477,9 @@ def roadmap_html(r, roadmaps, meta):
         nav = f'<div class="next-wrap"><p class="muted">{label}</p>' + "".join(f'<a class="next" href="../{n["slug"]}/"><strong>{escape(n["title"])} →</strong><span class="muted">{escape(n["tagline"])}</span></a>' for n in nxt) + "</div>"
     others = "".join(f'<a href="../{o["slug"]}/">{escape(o["title"])}</a>' for o in roadmaps if o is not r)
     url = f"{SITE_URL}/{r['slug']}/"
-    description = intro_summary(r["intro"]) if r.get("intro") else f"{r['title']}: {r['tagline']} {len(r['steps'])} free YouTube videos with GitHub repos to code along."
+    description = r["description"] if r.get("description") else f"{r['title']}: {r['tagline']} {len(r['steps'])} free YouTube videos with GitHub repos to code along."
     schema = [
-        {"@context": "https://schema.org", "@type": "Course", "name": f"{r['title']} roadmap", "description": description if r.get("intro") else r["tagline"], "url": url, "inLanguage": "en",
+        {"@context": "https://schema.org", "@type": "Course", "name": f"{r['title']} roadmap", "description": r.get("description", r["tagline"]), "url": url, "inLanguage": "en",
          "provider": {"@type": "Organization", "name": "AI Roadmaps", "url": f"{SITE_URL}/"},
          "isAccessibleForFree": True, "educationalLevel": r["level"], "coursePrerequisites": r["prereqs"], "timeRequired": iso_duration(r["seconds"]),
          "offers": {"@type": "Offer", "category": "Free", "price": 0, "priceCurrency": "USD"},
