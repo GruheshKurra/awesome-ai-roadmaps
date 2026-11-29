@@ -10,7 +10,7 @@
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg" height="28"></a>
 </p>
 
-<p align="center"><b>44 roadmaps · 553 videos · 274 hours of video · 171 GitHub repos</b></p>
+<p align="center"><b>45 roadmaps · 567 videos · 280 hours of video · 175 GitHub repos</b></p>
 
 <p align="center"><a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/"><b>Open the interactive website →</b></a> (track your progress, step by step)</p>
 
@@ -18,7 +18,7 @@
 
 ## Pick a path
 
-New here? Follow the path that matches your goal, or browse [all 44 roadmaps](#roadmaps) below.
+New here? Follow the path that matches your goal, or browse [all 45 roadmaps](#roadmaps) below.
 
 - **Total beginner:** [Python & Math for AI](roadmaps/foundations.md) → [Machine Learning](roadmaps/machine-learning.md) → [Deep Learning](roadmaps/deep-learning.md)
 - **Developer building with AI:** [AI Engineering](roadmaps/ai-engineering.md) → [AI Agents & MCP](roadmaps/ai-agents.md)
@@ -31,7 +31,7 @@ New here? Follow the path that matches your goal, or browse [all 44 roadmaps](#r
 
 ## Roadmaps
 
-**Recently added:** [Classical AI: Search and Games](roadmaps/classical-ai-search-and-games.md) (Nov 23) · [AI for Finance](roadmaps/ai-for-finance.md) (Nov 13) · [World Models](roadmaps/world-models.md) (Nov 9)
+**Recently added:** [Classical Computer Vision & Image Processing](roadmaps/classical-computer-vision-and-image-processing.md) (Nov 29) · [Classical AI: Search and Games](roadmaps/classical-ai-search-and-games.md) (Nov 23) · [AI for Finance](roadmaps/ai-for-finance.md) (Nov 13)
 
 | # | Roadmap | Level | Steps | Video time |
 | ---: | --- | --- | ---: | ---: |
@@ -79,6 +79,7 @@ New here? Follow the path that matches your goal, or browse [all 44 roadmaps](#r
 | 42 | **[World Models](roadmaps/world-models.md)**<br><sub>Models that learn how an environment responds to actions, then plan or train agents inside it: model-based RL, Dreamer, MuZero, Genie, world foundation models, and JEPA-style planning.</sub> | Advanced | 10 | 6h 07m |
 | 43 | **[AI for Finance](roadmaps/ai-for-finance.md)**<br><sub>Machine learning for markets and money: how quant firms work, portfolios and factors, honest backtesting, financial text, credit risk, and LLMs in finance. Education, not investment advice.</sub> | Intermediate | 11 | 8h 26m |
 | 44 | **[Classical AI: Search and Games](roadmaps/classical-ai-search-and-games.md)**<br><sub>Solving problems by searching instead of learning from data: route finding, local search, constraint solving, game trees and logic, the methods behind puzzle solvers and game bots.</sub> | Beginner | 13 | 5h 32m |
+| 45 | **[Classical Computer Vision & Image Processing](roadmaps/classical-computer-vision-and-image-processing.md)**<br><sub>Image processing without neural networks: filters, edges, thresholds, lines, corners, SIFT features, panoramas, motion and HOG, with Python code in OpenCV and scikit-image.</sub> | Intermediate | 14 | 5h 59m |
 
 ## Start right now
 
@@ -98,21 +99,21 @@ The GitHub repos the roadmaps use most. Clone them and code along.
 
 | Repo | Stars | Used in |
 | --- | ---: | --- |
-| [ollama/ollama](https://github.com/ollama/ollama) | ★ 188.1k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 148.5k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 136.2k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
-| [openai/whisper](https://github.com/openai/whisper) | ★ 113.5k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 109k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 97.5k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
+| [ollama/ollama](https://github.com/ollama/ollama) | ★ 188.5k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 149.1k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 136.6k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
+| [openai/whisper](https://github.com/openai/whisper) | ★ 113.7k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 109.3k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 97.8k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 92.5k | [Machine Learning](roadmaps/machine-learning.md) |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 92.2k | [AI Agents & MCP](roadmaps/ai-agents.md) |
-| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | ★ 85.2k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
-| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | ★ 80.9k | [AI Agents & MCP](roadmaps/ai-agents.md) |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 92.3k | [AI Agents & MCP](roadmaps/ai-agents.md) |
+| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | ★ 85.3k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | ★ 81.2k | [AI Agents & MCP](roadmaps/ai-agents.md) |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 80.5k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 80.4k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 80.2k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
-| [docling-project/docling](https://github.com/docling-project/docling) | ★ 71k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
-| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 65.1k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | ★ 64.2k | [Self-Driving Cars & Autonomous Systems](roadmaps/self-driving-cars-and-autonomous-systems.md) |
+| [docling-project/docling](https://github.com/docling-project/docling) | ★ 71.2k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 65.2k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | ★ 64.3k | [Self-Driving Cars & Autonomous Systems](roadmaps/self-driving-cars-and-autonomous-systems.md) |
 
 ## How it works
 

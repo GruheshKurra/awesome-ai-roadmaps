@@ -1,0 +1,90 @@
+{
+  "slug": "classical-computer-vision-and-image-processing",
+  "order": 45,
+  "added": "2026-11-29",
+  "title": "Classical Computer Vision & Image Processing",
+  "level": "Intermediate",
+  "tagline": "Image processing without neural networks: filters, edges, thresholds, lines, corners, SIFT features, panoramas, motion and HOG, with Python code in OpenCV and scikit-image.",
+  "prereqs": "Python & Math for AI (NumPy, plus eigenvalues for corners and matrices for homographies). No deep learning needed.",
+  "steps": [
+    {
+      "title": "How digital images work",
+      "video": "06OHflWNCOE",
+      "why": "Pixels and colour channels: how a picture is stored as a grid of numbers."
+    },
+    {
+      "title": "OpenCV with Python",
+      "video": "oXlwWbU8l2o",
+      "why": "Code along through thresholding; stop at 2:26:27, before edge detection, which steps 4-5 cover.",
+      "repo": "jasmcaus/opencv-course"
+    },
+    {
+      "title": "Linear image filters and convolution",
+      "video": "-LD9MxBUFQo",
+      "why": "Convolution with a small kernel, from box filters to Gaussian smoothing."
+    },
+    {
+      "title": "Finding edges with the Sobel operator",
+      "video": "uihBwtPIBxM",
+      "why": "Image gradients from two small kernels mark where brightness changes fast."
+    },
+    {
+      "title": "Canny edge detector",
+      "video": "sRFM5IEqR2w",
+      "why": "Smoothing, gradients, thinning and two thresholds give clean one-pixel edges."
+    },
+    {
+      "title": "Thresholding with Otsu's method",
+      "video": "jUUkMaNuHP8",
+      "why": "Maximise between-class variance to pick a threshold; demo is MATLAB, OpenCV has THRESH_OTSU."
+    },
+    {
+      "title": "Erosion, dilation, opening and closing",
+      "video": "d1we_yqUASg",
+      "why": "Grow and shrink shapes in binary masks to remove specks and close small gaps."
+    },
+    {
+      "title": "Hough transform for lines",
+      "video": "XRBc_xkZREg",
+      "why": "Edge pixels vote in parameter space; peaks are the lines in the image."
+    },
+    {
+      "title": "Corner detection",
+      "video": "Z_HwkG90Yvw",
+      "why": "Corners change in every direction; eigenvalues of a gradient matrix detect them."
+    },
+    {
+      "title": "SIFT features",
+      "video": "4AvTMVD9ig0",
+      "why": "Difference-of-Gaussian keypoints with gradient descriptors that match across scale and rotation.",
+      "repo": "rmislam/PythonSIFT"
+    },
+    {
+      "title": "Computing a homography",
+      "video": "l_qjO4cM74o",
+      "why": "Four matches, no three collinear, give the warp for a flat scene or turning camera.",
+      "repo": "OpenStitching/stitching"
+    },
+    {
+      "title": "RANSAC for outlier matches",
+      "video": "EkYXjmiolBg",
+      "why": "Sample four matches many times, then refit on the largest inlier set."
+    },
+    {
+      "title": "Optical flow",
+      "video": "5AUypv5BNbI",
+      "why": "Estimate how pixels move between frames, assuming each point keeps its brightness."
+    },
+    {
+      "title": "Histogram of oriented gradients (HOG)",
+      "video": "RaaGoB8XnxM",
+      "why": "Gradient-direction histograms over small cells; scikit-image's hog function computes them.",
+      "repo": "scikit-image/scikit-image"
+    }
+  ],
+  "projects": [
+    "Build a document scanner: find a page's outline with Canny and contours, then warp it flat with a perspective transform.",
+    "Stitch a panorama from three overlapping photos taken by turning in place: warp each outer photo onto the middle one with its own SIFT and RANSAC homography, then blend.",
+    "Detect the straight lines of a road or sports court in a short video with Canny and the Hough transform."
+  ]
+}
