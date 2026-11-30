@@ -10,7 +10,7 @@
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg" height="28"></a>
 </p>
 
-<p align="center"><b>45 roadmaps · 567 videos · 280 hours of video · 175 GitHub repos</b></p>
+<p align="center"><b>45 roadmaps · 568 videos · 280 hours of video · 175 GitHub repos</b></p>
 
 <p align="center"><a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/"><b>Open the interactive website →</b></a> (track your progress, step by step)</p>
 
@@ -35,7 +35,7 @@ New here? Follow the path that matches your goal, or browse [all 45 roadmaps](#r
 
 | # | Roadmap | Level | Steps | Video time |
 | ---: | --- | --- | ---: | ---: |
-| 1 | **[Python & Math for AI](roadmaps/foundations.md)**<br><sub>The Python, NumPy, linear algebra, calculus, and probability you actually need before touching models.</sub> | Beginner | 13 | 6h 54m |
+| 1 | **[Python & Math for AI](roadmaps/foundations.md)**<br><sub>The Python, NumPy, linear algebra, calculus, and probability you actually need before touching models.</sub> | Beginner | 14 | 7h 04m |
 | 2 | **[Machine Learning](roadmaps/machine-learning.md)**<br><sub>Classic ML the way practitioners use it: regression, trees, boosting, evaluation, and scikit-learn.</sub> | Beginner | 14 | 5h 10m |
 | 3 | **[Deep Learning](roadmaps/deep-learning.md)**<br><sub>Neural networks from the inside: backprop, build your own autograd, CNNs, RNNs, and PyTorch.</sub> | Intermediate | 14 | 11h 01m |
 | 4 | **[LLMs from Scratch](roadmaps/llms-from-scratch.md)**<br><sub>Understand and build GPT: tokenizers, attention, transformers, GPT-2, Llama, mixture of experts.</sub> | Intermediate | 15 | 22h 04m |
@@ -99,18 +99,18 @@ The GitHub repos the roadmaps use most. Clone them and code along.
 
 | Repo | Stars | Used in |
 | --- | ---: | --- |
-| [ollama/ollama](https://github.com/ollama/ollama) | ★ 188.5k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 149.1k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 136.6k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
-| [openai/whisper](https://github.com/openai/whisper) | ★ 113.7k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
+| [ollama/ollama](https://github.com/ollama/ollama) | ★ 188.6k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 149.3k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 136.7k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
+| [openai/whisper](https://github.com/openai/whisper) | ★ 113.8k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
 | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 109.3k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 97.8k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 97.9k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 92.5k | [Machine Learning](roadmaps/machine-learning.md) |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 92.3k | [AI Agents & MCP](roadmaps/ai-agents.md) |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 92.4k | [AI Agents & MCP](roadmaps/ai-agents.md) |
 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | ★ 85.3k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
-| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | ★ 81.2k | [AI Agents & MCP](roadmaps/ai-agents.md) |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | ★ 81.3k | [AI Agents & MCP](roadmaps/ai-agents.md) |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 80.5k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 80.4k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 80.5k | [AI Engineering](roadmaps/ai-engineering.md) |
 | [docling-project/docling](https://github.com/docling-project/docling) | ★ 71.2k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 65.2k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | ★ 64.3k | [Self-Driving Cars & Autonomous Systems](roadmaps/self-driving-cars-and-autonomous-systems.md) |

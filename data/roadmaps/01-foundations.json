@@ -10,7 +10,7 @@
     {
       "title": "Python from zero",
       "video": "K5KVEU3aaeQ",
-      "why": "Variables, loops, functions, and classes in one sitting."
+      "why": "Variables, strings, conditions, loops and functions; this course stops before lists and classes."
     },
     {
       "title": "NumPy arrays",
@@ -46,9 +46,14 @@
       "why": "Why stacking layers is composing functions."
     },
     {
+      "title": "The determinant",
+      "video": "Ip3X9LOh2dk",
+      "why": "How much a matrix scales area; zero means it squashes space flat."
+    },
+    {
       "title": "Eigenvectors and eigenvalues",
       "video": "PFDu9oVAE-g",
-      "why": "The idea behind PCA and many stability tricks."
+      "why": "Vectors a matrix only scales, used in PCA; the eigenbasis ending assumes change of basis."
     },
     {
       "title": "The essence of calculus",
@@ -58,7 +63,7 @@
     {
       "title": "Derivatives",
       "video": "9vKqVkMQHKk",
-      "why": "Gradients are just derivatives, and gradients train every model."
+      "why": "What a derivative really measures; gradients built from derivatives train neural networks."
     },
     {
       "title": "Bayes' theorem",
@@ -80,6 +85,6 @@
   "projects": [
     "Load a real CSV (e.g. NYC taxi trips) with pandas, clean it, and answer five questions with one chart each.",
     "Solve the first 30 numpy-100 exercises without a single Python loop.",
-    "Implement linear regression with plain NumPy and gradient descent, then plot the loss curve."
+    "Apply rotation, shear and scaling matrices to a grid of points with NumPy, plot before and after, and check that np.linalg.eig's eigenvectors for the shear and scaling stay on their own line (a rotation has none)."
   ]
 }
