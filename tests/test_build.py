@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build import prose_errors  # noqa: E402
+from build import intro_errors, prose_errors  # noqa: E402
 
 GOOD = "Learn classical computer vision with OpenCV, from filters and edges to SIFT and panoramas."
 
@@ -62,6 +62,22 @@ class ProseTest(unittest.TestCase):
     def test_absent_and_wrong_type(self):
         self.assertEqual(prose_errors({}), [])
         self.assertNotEqual(prose_errors({"intro": 5}), [])
+
+
+class IntroTest(unittest.TestCase):
+    def test_intro_rules(self):
+        words = " ".join(["word"] * 70) + "."
+        self.assertEqual(intro_errors({}), [])
+        self.assertEqual(intro_errors({"intro": words, "description": GOOD}), [])
+        self.assertNotEqual(intro_errors({"intro": "Too short.", "description": GOOD}), [])
+        self.assertNotEqual(intro_errors({"intro": words}), [])
+
+    def test_wrong_type_does_not_crash(self):
+        for intro in (None, 5, ["a"]):
+            with self.subTest(intro=intro):
+                r = {"intro": intro, "description": GOOD}
+                self.assertEqual(intro_errors(r), [])
+                self.assertNotEqual(prose_errors(r), [])
 
 
 if __name__ == "__main__":

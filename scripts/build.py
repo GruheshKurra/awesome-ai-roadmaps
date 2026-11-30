@@ -60,11 +60,7 @@ def load():
             errors.append(f"{r.get('slug')}: added must be a YYYY-MM-DD date")
         if r.get("level") not in LEVELS:
             errors.append(f"{r['slug']}: level must be one of {LEVELS}")
-        if "intro" in r and not 60 <= len(r["intro"].split()) <= 120:
-            errors.append(f"{r['slug']}: intro must be 60-120 words")
-        if "intro" in r and "description" not in r:
-            errors.append(f"{r['slug']}: a roadmap with an intro needs a description")
-        errors += [f"{r['slug']}: {e}" for e in prose_errors(r)]
+        errors += [f"{r['slug']}: {e}" for e in intro_errors(r) + prose_errors(r)]
         if not 6 <= len(r.get("steps", [])) <= 16:
             errors.append(f"{r['slug']}: expected 6-16 steps")
         for step in r.get("steps", []):
@@ -149,6 +145,18 @@ def next_roadmaps(r, roadmaps, limit=3):
 def recent(roadmaps, limit=3):
     """The newest roadmaps by the date they were added, latest first."""
     return sorted(roadmaps, key=lambda r: (r["added"], r["order"]), reverse=True)[:limit]
+
+
+def intro_errors(r):
+    """An intro is 60-120 words and needs a description for search snippets."""
+    if "intro" not in r:
+        return []
+    errors = []
+    if isinstance(r["intro"], str) and not 60 <= len(r["intro"].split()) <= 120:
+        errors.append("intro must be 60-120 words")
+    if "description" not in r:
+        errors.append("a roadmap with an intro needs a description")
+    return errors
 
 
 def prose_errors(r):

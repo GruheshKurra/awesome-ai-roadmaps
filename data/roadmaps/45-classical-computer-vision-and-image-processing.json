@@ -41,7 +41,7 @@
     {
       "title": "Erosion, dilation, opening and closing",
       "video": "d1we_yqUASg",
-      "why": "Grow and shrink shapes in binary masks to remove specks and close small gaps."
+      "why": "Shrink and grow masks to clear specks and gaps; opening and closing can change area."
     },
     {
       "title": "Hough transform for lines",
@@ -62,7 +62,7 @@
     {
       "title": "Computing a homography",
       "video": "l_qjO4cM74o",
-      "why": "Four matches, no three collinear, give the warp for a flat scene or turning camera.",
+      "why": "Four matches, no three collinear, fix the warp for flat scenes or pure camera rotation.",
       "repo": "OpenStitching/stitching"
     },
     {
@@ -84,7 +84,7 @@
   ],
   "projects": [
     "Build a document scanner: find a page's outline with Canny and contours, then warp it flat with a perspective transform.",
-    "Stitch a panorama from three overlapping photos taken by turning in place: warp each outer photo onto the middle one with its own SIFT and RANSAC homography, then blend.",
+    "Stitch a panorama from three overlapping photos taken by rotating the camera about its lens without stepping sideways: warp each outer photo onto the middle one with its own SIFT and RANSAC homography, then blend.",
     "Detect the straight lines of a road or sports court in a short video with Canny and the Hough transform."
   ]
 }
