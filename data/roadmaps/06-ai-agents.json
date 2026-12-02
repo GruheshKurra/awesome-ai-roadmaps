@@ -5,7 +5,7 @@
   "title": "AI Agents & MCP",
   "level": "Intermediate",
   "tagline": "Agents that call tools, use MCP servers, plan, and coordinate, and how to tell if they work.",
-  "prereqs": "AI Engineering.",
+  "prereqs": "AI Engineering. Steps 5 and 13 call open models through Hugging Face Inference Providers: you need a Hugging Face token, and free accounts get only small monthly credits.",
   "steps": [
     {
       "title": "What are AI agents?",
@@ -29,9 +29,9 @@
     },
     {
       "title": "Build an agent from scratch",
-      "video": "bTMPwUgLZf0",
-      "why": "A working agent in Python in about 30 minutes.",
-      "repo": "microsoft/ai-agents-for-beginners"
+      "video": "vHDwpoSFdQY",
+      "why": "A tool-calling agent loop in Python with no agent framework.",
+      "repo": "huggingface/hub-tutorials"
     },
     {
       "title": "What is MCP?",
@@ -72,10 +72,10 @@
       "repo": "openai/openai-agents-python"
     },
     {
-      "title": "Agents with Hugging Face",
-      "video": "iLVyYDbdSmM",
-      "why": "Kick-off for a free, hands-on agents course.",
-      "repo": "huggingface/agents-course"
+      "title": "Build agents with smolagents",
+      "video": "dSGS6-iGhyo",
+      "why": "Hugging Face's small agent library: open models, custom tools, Hub sharing, a Gradio UI.",
+      "repo": "huggingface/smolagents"
     },
     {
       "title": "Evaluate agents",
