@@ -24,6 +24,10 @@ Level: **Beginner** · 14 steps · 7h 04m of video · Prerequisites: None. Start
 | 13 | <a href="https://www.youtube.com/watch?v=rzFX5NWojp0"><img src="https://i.ytimg.com/vi/rzFX5NWojp0/mqdefault.jpg" width="200" alt="The normal distribution"></a> | **The normal distribution**<br>[The Normal Distribution, Clearly Explained!!!](https://www.youtube.com/watch?v=rzFX5NWojp0)<br><sub>StatQuest with Josh Starmer · 5 min</sub><br>The distribution behind initialization, noise, and diffusion. |  |
 | 14 | <a href="https://www.youtube.com/watch?v=XepXtl9YKwc"><img src="https://i.ytimg.com/vi/XepXtl9YKwc/mqdefault.jpg" width="200" alt="Maximum likelihood"></a> | **Maximum likelihood**<br>[Maximum Likelihood, clearly explained!!!](https://www.youtube.com/watch?v=XepXtl9YKwc)<br><sub>StatQuest with Josh Starmer · 6 min</sub><br>The principle behind almost every loss function. | [mml-book/mml-book.github.io](https://github.com/mml-book/mml-book.github.io)<br><sub>★ 16.3k</sub> |
 
+## About this roadmap
+
+Learn the Python, NumPy, pandas, plotting and maths you need before machine learning, from free videos, starting from zero. It is for people who have never coded, or who code but have forgotten their linear algebra and probability. A beginner Python course covers variables, loops and functions, then you work with arrays in NumPy, tables in pandas and charts in Matplotlib. Short 3Blue1Brown videos build intuition for vectors, matrices, determinants, eigenvectors, derivatives and Bayes' theorem, and two StatQuest videos explain the normal distribution and maximum likelihood. It takes about 7 hours of video. The projects ask you to clean and chart a real dataset, solve NumPy exercises without loops and plot matrix transformations.
+
 ## Build it
 
 - Load a real CSV (e.g. NYC taxi trips) with pandas, clean it, and answer five questions with one chart each.

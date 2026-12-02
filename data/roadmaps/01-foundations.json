@@ -5,6 +5,8 @@
   "title": "Python & Math for AI",
   "level": "Beginner",
   "tagline": "The Python, NumPy, linear algebra, calculus, and probability you actually need before touching models.",
+  "intro": "Learn the Python, NumPy, pandas, plotting and maths you need before machine learning, from free videos, starting from zero. It is for people who have never coded, or who code but have forgotten their linear algebra and probability. A beginner Python course covers variables, loops and functions, then you work with arrays in NumPy, tables in pandas and charts in Matplotlib. Short 3Blue1Brown videos build intuition for vectors, matrices, determinants, eigenvectors, derivatives and Bayes' theorem, and two StatQuest videos explain the normal distribution and maximum likelihood. It takes about 7 hours of video. The projects ask you to clean and chart a real dataset, solve NumPy exercises without loops and plot matrix transformations.",
+  "description": "Learn the Python, NumPy, pandas, plotting and maths you need before machine learning, from free videos, starting from zero.",
   "prereqs": "None. Start here if you have never coded.",
   "steps": [
     {
