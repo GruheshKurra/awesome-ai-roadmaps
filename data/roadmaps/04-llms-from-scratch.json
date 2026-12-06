@@ -7,7 +7,7 @@
   "tagline": "Understand and build GPT: tokenizers, attention, transformers, GPT-2, Llama, mixture of experts.",
   "intro": "Learn how large language models work and build them in code: tokenizers, attention, a small GPT, GPT-2, Llama and mixture of experts. It is for people who already know the basics of deep learning and PyTorch. Short overviews set the scene, then visual explanations of transformers and attention lead into building a tokenizer and a small GPT you can train on a laptop. Reproducing GPT-2 follows; its full training run needs substantial GPU compute (renting one is one option), so treat it as optional. Later steps cover how a base model becomes a chat assistant, rotary position embeddings, a Llama implementation, mixture of experts and multi-head latent attention, closing with the first lecture of Stanford's CS336.",
   "description": "Learn how large language models work and build them in code: tokenizers, attention, a small GPT, GPT-2, Llama and mixture of experts.",
-  "prereqs": "Deep Learning.",
+  "prereqs": "Deep Learning. Step 9's full GPT-2 run needs rented GPUs (about an hour on 8 A100s); smaller settings run on one GPU. Step 12's inference script needs Llama 2 weights, which require accepting Meta's licence, and about 14 GB of GPU memory for the 7B model (roughly 28 GB of RAM on CPU).",
   "steps": [
     {
       "title": "LLMs in 8 minutes",
@@ -22,12 +22,12 @@
     {
       "title": "Transformers, visually",
       "video": "wjZofJX0v4M",
-      "why": "The architecture behind every modern LLM."
+      "why": "The transformer architecture that GPT-style LLMs are built on."
     },
     {
       "title": "Attention, step by step",
       "video": "eMlx5fFNoYc",
-      "why": "The one mechanism everything depends on."
+      "why": "How tokens pass information to each other, the transformer's core operation."
     },
     {
       "title": "How LLMs store facts",
@@ -55,8 +55,8 @@
     {
       "title": "Reproduce GPT-2",
       "video": "l8pRSuU81PU",
-      "why": "Real training: data, mixed precision, multi-GPU, and evals.",
-      "repo": "karpathy/llm.c"
+      "why": "Real training: data, mixed precision, multi-GPU, and evals. The repo's commits follow the video.",
+      "repo": "karpathy/build-nanogpt"
     },
     {
       "title": "From base model to ChatGPT",
@@ -70,10 +70,10 @@
       "why": "How modern models encode position."
     },
     {
-      "title": "Code Llama from scratch",
+      "title": "Llama 2 from scratch in code",
       "video": "oM4VmoabDAI",
-      "why": "RMSNorm, RoPE, grouped-query attention, and the KV cache in PyTorch.",
-      "repo": "naklecha/llama3-from-scratch"
+      "why": "RMSNorm, RoPE, grouped-query attention, and the KV cache in PyTorch, with the video's own code.",
+      "repo": "hkproj/pytorch-llama"
     },
     {
       "title": "Mixture of experts",
