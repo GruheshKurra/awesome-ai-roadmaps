@@ -5,6 +5,8 @@
   "title": "AI Agents & MCP",
   "level": "Intermediate",
   "tagline": "Agents that call tools, use MCP servers, plan, and coordinate, and how to tell if they work.",
+  "intro": "Learn how AI agents work and how to build them: tool calling, the ReAct loop, MCP servers, context engineering, multi-agent systems and evaluation. It is for people who have finished AI Engineering and can call an LLM API from Python. Short explainers and an Anthropic talk cover what an agent is and when a simple workflow is the better choice. You then code a tool-calling agent loop in Python without a framework, learn how the Model Context Protocol connects models to tools and data, and build your own MCP server. Later steps cover context failures, packaging expertise as skills, multi-agent systems, Hugging Face's smolagents library and how to evaluate agents. It takes just over 4 hours of video.",
+  "description": "Learn how AI agents work and how to build them: tool calling, the ReAct loop, MCP servers, multi-agent systems and evaluation.",
   "prereqs": "AI Engineering. Steps 5 and 13 call open models through Hugging Face Inference Providers: you need a Hugging Face token, and free accounts get only small monthly credits.",
   "steps": [
     {

@@ -24,6 +24,10 @@ Level: **Intermediate** · 14 steps · 4h 20m of video · Prerequisites: [AI Eng
 | 13 | <a href="https://www.youtube.com/watch?v=dSGS6-iGhyo"><img src="https://i.ytimg.com/vi/dSGS6-iGhyo/mqdefault.jpg" width="200" alt="Build agents with smolagents"></a> | **Build agents with smolagents**<br>[Building Agents with Smolagents](https://www.youtube.com/watch?v=dSGS6-iGhyo)<br><sub>Hugging Face · 19 min</sub><br>Hugging Face's small agent library: open models, custom tools, Hub sharing, a Gradio UI. | [huggingface/smolagents](https://github.com/huggingface/smolagents)<br><sub>★ 30.7k</sub> |
 | 14 | <a href="https://www.youtube.com/watch?v=vuBvf7ZRKTA"><img src="https://i.ytimg.com/vi/vuBvf7ZRKTA/mqdefault.jpg" width="200" alt="Evaluate agents"></a> | **Evaluate agents**<br>[How to evaluate agents in practice](https://www.youtube.com/watch?v=vuBvf7ZRKTA)<br><sub>Google Cloud Tech · 11 min</sub><br>Measure trajectories and outcomes, not vibes. | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)<br><sub>★ 10.3k</sub> |
 
+## About this roadmap
+
+Learn how AI agents work and how to build them: tool calling, the ReAct loop, MCP servers, context engineering, multi-agent systems and evaluation. It is for people who have finished AI Engineering and can call an LLM API from Python. Short explainers and an Anthropic talk cover what an agent is and when a simple workflow is the better choice. You then code a tool-calling agent loop in Python without a framework, learn how the Model Context Protocol connects models to tools and data, and build your own MCP server. Later steps cover context failures, packaging expertise as skills, multi-agent systems, Hugging Face's smolagents library and how to evaluate agents. It takes just over 4 hours of video.
+
 ## Build it
 
 - Write a 150-line agent with no framework: a model, three tools, a loop, and a log of every step.
