@@ -6,6 +6,8 @@
   "level": "Beginner",
   "tagline": "Build real products on top of LLMs: prompting, APIs, structured output, RAG, evals, and local models.",
   "prereqs": "Basic Python. No ML background needed.",
+  "description": "Build products on top of LLMs: prompting, APIs, structured output, RAG, hybrid search, evals and local models.",
+  "intro": "Learn to build products on top of large language models: prompting, calling models from code, structured output, RAG, evals and local models. It is for people who know basic Python; no machine learning background is needed. Karpathy's own LLM workflow and an Anthropic prompting session come first. You then serve a local Ollama model behind your own FastAPI endpoint, see how libraries like Outlines force valid JSON, and build retrieval-augmented generation from scratch, adding hybrid search and reranking. Later steps cover when to fine-tune instead, context engineering, and Hamel Husain's approach to evals with error analysis and LLM judges. Chip Huyen closes with the big picture. It takes about 10 hours of video.",
   "steps": [
     {
       "title": "How to actually use LLMs",

@@ -24,6 +24,10 @@ Level: **Beginner** · 14 steps · 10h 07m of video · Prerequisites: Basic Pyth
 | 13 | <a href="https://www.youtube.com/watch?v=UtSSMs6ObqY"><img src="https://i.ytimg.com/vi/UtSSMs6ObqY/mqdefault.jpg" width="200" alt="Run models locally"></a> | **Run models locally**<br>[Learn Ollama in 15 Minutes - Run LLM Models Locally for FREE](https://www.youtube.com/watch?v=UtSSMs6ObqY)<br><sub>Tech With Tim · 14 min</sub><br>Free, private, offline LLMs on your laptop. | [ollama/ollama](https://github.com/ollama/ollama)<br><sub>★ 189.4k</sub> |
 | 14 | <a href="https://www.youtube.com/watch?v=98o_L3jlixw"><img src="https://i.ytimg.com/vi/98o_L3jlixw/mqdefault.jpg" width="200" alt="The AI engineering big picture"></a> | **The AI engineering big picture**<br>[AI Engineering with Chip Huyen](https://www.youtube.com/watch?v=98o_L3jlixw)<br><sub>The Pragmatic Engineer · 1h 15m</sub><br>How the job differs from ML engineering, from the author of AI Engineering. | [chiphuyen/aie-book](https://github.com/chiphuyen/aie-book)<br><sub>★ 18.5k</sub> |
 
+## About this roadmap
+
+Learn to build products on top of large language models: prompting, calling models from code, structured output, RAG, evals and local models. It is for people who know basic Python; no machine learning background is needed. Karpathy's own LLM workflow and an Anthropic prompting session come first. You then serve a local Ollama model behind your own FastAPI endpoint, see how libraries like Outlines force valid JSON, and build retrieval-augmented generation from scratch, adding hybrid search and reranking. Later steps cover when to fine-tune instead, context engineering, and Hamel Husain's approach to evals with error analysis and LLM judges. Chip Huyen closes with the big picture. It takes about 10 hours of video.
+
 ## Build it
 
 - Build "chat with my PDFs" over 20 of your own documents. Cite the source chunk in every answer.
