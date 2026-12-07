@@ -10,7 +10,7 @@
     {
       "title": "How to actually use LLMs",
       "video": "EWvNQjAaOHw",
-      "why": "Practical habits from someone who builds them."
+      "why": "Karpathy's own workflow: choosing models, thinking modes, search, files and code tools."
     },
     {
       "title": "Prompting 101",
@@ -21,13 +21,14 @@
     {
       "title": "Call an LLM from code",
       "video": "cy6EAp4iNN4",
-      "why": "Wrap a model in your own API with FastAPI.",
-      "repo": "anthropics/claude-cookbooks"
+      "why": "Serve a local Ollama model behind your own FastAPI endpoint with an API key.",
+      "repo": "techwithtim/API-For-Your-LLM"
     },
     {
       "title": "Structured output",
       "video": "xpvFinvqRCA",
-      "why": "Get reliable JSON out of a model, and why it works."
+      "why": "How JSON modes and Outlines constrain tokens with regex, state machines and grammars.",
+      "repo": "dottxt-ai/outlines"
     },
     {
       "title": "Embeddings and vector databases",
