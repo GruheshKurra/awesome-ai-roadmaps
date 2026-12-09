@@ -21,6 +21,10 @@ Level: **Advanced** · 11 steps · 6h 35m of video · Prerequisites: [LLMs from 
 | 10 | <a href="https://www.youtube.com/watch?v=DCqqCLlsIBU"><img src="https://i.ytimg.com/vi/DCqqCLlsIBU/mqdefault.jpg" width="200" alt="DeepSeek-R1"></a> | **DeepSeek-R1**<br>[DeepSeek-R1 Paper Explained - A New RL LLMs Era in AI?](https://www.youtube.com/watch?v=DCqqCLlsIBU)<br><sub>AI Papers Academy · 9 min</sub><br>How pure RL with checkable rewards produced a reasoning model. | [huggingface/open-r1](https://github.com/huggingface/open-r1)<br><sub>★ 26.5k</sub> |
 | 11 | <a href="https://www.youtube.com/watch?v=OkEGJ5G3foU"><img src="https://i.ytimg.com/vi/OkEGJ5G3foU/mqdefault.jpg" width="200" alt="RL for LLMs, hands on"></a> | **RL for LLMs, hands on**<br>[[Full Workshop] Reinforcement Learning, Kernels, Reasoning, Quantization & Agents — Daniel Han](https://www.youtube.com/watch?v=OkEGJ5G3foU)<br><sub>AI Engineer · 2h 42m</sub><br>Derives REINFORCE, PPO and GRPO, then trains with GRPO in Unsloth; stop at 2:33. | [unslothai/notebooks](https://github.com/unslothai/notebooks)<br><sub>★ 5.9k</sub> |
 
+## About this roadmap
+
+Learn how to adapt open language models to your own tasks and how reasoning models are trained. It is for people who have finished LLMs from Scratch and know how a transformer is trained. You start by deciding whether you need fine-tuning at all, then learn LoRA from its inventor and fine-tune a model with Hugging Face and with Unsloth. Next come RLHF and DPO, which tune a model on human preferences. The last steps explain test-time reasoning, GRPO, the DeepSeekMath paper and DeepSeek-R1, and end with a workshop that trains a model with GRPO. It takes about 6.5 hours of video.
+
 ## Build it
 
 - Fine-tune a 0.5B–3B model with QLoRA on 1,000 examples of a narrow task and compare it with the base model on 50 held-out cases.

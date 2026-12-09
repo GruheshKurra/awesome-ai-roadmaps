@@ -5,6 +5,8 @@
   "title": "Fine-Tuning & Reasoning Models",
   "level": "Advanced",
   "tagline": "Adapt open models with LoRA, align them with RLHF and DPO, and train reasoning with GRPO.",
+  "intro": "Learn how to adapt open language models to your own tasks and how reasoning models are trained. It is for people who have finished LLMs from Scratch and know how a transformer is trained. You start by deciding whether you need fine-tuning at all, then learn LoRA from its inventor and fine-tune a model with Hugging Face and with Unsloth. Next come RLHF and DPO, which tune a model on human preferences. The last steps explain test-time reasoning, GRPO, the DeepSeekMath paper and DeepSeek-R1, and end with a workshop that trains a model with GRPO. It takes about 6.5 hours of video.",
+  "description": "Learn to fine-tune open LLMs with LoRA, align them with RLHF and DPO, and train reasoning models with GRPO.",
   "prereqs": "LLMs from Scratch. The Unsloth notebooks run on a free Colab T4 GPU (16 GB).",
   "steps": [
     {
