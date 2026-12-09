@@ -5,7 +5,7 @@
   "title": "Fine-Tuning & Reasoning Models",
   "level": "Advanced",
   "tagline": "Adapt open models with LoRA, align them with RLHF and DPO, and train reasoning with GRPO.",
-  "prereqs": "LLMs from Scratch.",
+  "prereqs": "LLMs from Scratch. The Unsloth notebooks run on a free Colab T4 GPU (16 GB).",
   "steps": [
     {
       "title": "Do you even need fine-tuning?",
@@ -64,8 +64,8 @@
     {
       "title": "RL for LLMs, hands on",
       "video": "OkEGJ5G3foU",
-      "why": "A workshop covering RL, reasoning, kernels, and quantization.",
-      "repo": "mlabonne/llm-course"
+      "why": "Derives REINFORCE, PPO and GRPO, then trains with GRPO in Unsloth; stop at 2:33.",
+      "repo": "unslothai/notebooks"
     }
   ],
   "projects": [
