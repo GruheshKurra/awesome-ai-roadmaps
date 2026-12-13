@@ -10,7 +10,7 @@
 <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg" height="28"></a>
 </p>
 
-<p align="center"><b>45 roadmaps · 568 videos · 280 hours of video · 176 GitHub repos</b></p>
+<p align="center"><b>45 roadmaps · 568 videos · 280 hours of video · 177 GitHub repos</b></p>
 
 <p align="center"><a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/"><b>Open the interactive website →</b></a> (track your progress, step by step)</p>
 
@@ -99,20 +99,20 @@ The GitHub repos the roadmaps use most. Clone them and code along.
 
 | Repo | Stars | Used in |
 | --- | ---: | --- |
-| [ollama/ollama](https://github.com/ollama/ollama) | ★ 189.7k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 150.6k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 138.4k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
-| [openai/whisper](https://github.com/openai/whisper) | ★ 114.5k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 109.8k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 98.5k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 92.7k | [Machine Learning](roadmaps/machine-learning.md) |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 92.7k | [AI Agents & MCP](roadmaps/ai-agents.md) |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 82.7k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
+| [ollama/ollama](https://github.com/ollama/ollama) | ★ 190k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 151.1k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 139.1k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
+| [openai/whisper](https://github.com/openai/whisper) | ★ 114.6k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 109.9k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 98.8k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 92.8k | [AI Agents & MCP](roadmaps/ai-agents.md) |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 92.8k | [Machine Learning](roadmaps/machine-learning.md) |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 83.7k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 80.7k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [docling-project/docling](https://github.com/docling-project/docling) | ★ 71.7k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
+| [docling-project/docling](https://github.com/docling-project/docling) | ★ 71.9k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 65.5k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | ★ 64.4k | [Self-Driving Cars & Autonomous Systems](roadmaps/self-driving-cars-and-autonomous-systems.md) |
-| [karpathy/nanochat](https://github.com/karpathy/nanochat) | ★ 61.2k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [karpathy/nanochat](https://github.com/karpathy/nanochat) | ★ 61.3k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | ★ 55.2k | [Computer Vision](roadmaps/computer-vision.md) |
 
 ## How it works
