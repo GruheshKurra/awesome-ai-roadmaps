@@ -23,6 +23,10 @@ Level: **Advanced** · 13 steps · 6h 59m of video · Prerequisites: [LLMs from 
 | 12 | <a href="https://www.youtube.com/watch?v=9EdYwMMABnA"><img src="https://i.ytimg.com/vi/9EdYwMMABnA/mqdefault.jpg" width="200" alt="Hybrid Mamba-Transformer models"></a> | **Hybrid Mamba-Transformer models**<br>[Hymba by NVIDIA: A Hybrid Mamba-Transformer SOTA Small LM](https://www.youtube.com/watch?v=9EdYwMMABnA)<br><sub>AI Papers Academy · 9 min</sub><br>NVIDIA's Hymba mixes attention and Mamba heads in one small model. |  |
 | 13 | <a href="https://www.youtube.com/watch?v=fTjPEE0fk-U"><img src="https://i.ytimg.com/vi/fTjPEE0fk-U/mqdefault.jpg" width="200" alt="DeepSeek-V3, putting it together"></a> | **DeepSeek-V3, putting it together**<br>[How Did They Do It? DeepSeek V3 and R1 Explained](https://www.youtube.com/watch?v=fTjPEE0fk-U)<br><sub>No Hype AI · 11 min</sub><br>How MoE, MLA, and training tricks combine in one frontier model. |  |
 
+## About this roadmap
+
+Learn how modern language models add parameters while keeping the compute per token low, and how attention is made cheaper or replaced. It is for people who have finished LLMs from Scratch and can read PyTorch. You start with sparse mixture of experts: routers, top-k gating and load balancing, then Switch Transformers, token routing in code and Mixtral line by line. A Stanford lecture covers MoE in real models, then expert parallelism across GPUs. The second half covers grouped-query, latent and sparse attention, linear attention, Mamba state space models and a hybrid, and ends with how DeepSeek-V3 combines several of these ideas. It takes about 7 hours of video.
+
 ## Build it
 
 - Add a top-2 MoE feed-forward layer to a small GPT and compare loss per compute with the dense version.

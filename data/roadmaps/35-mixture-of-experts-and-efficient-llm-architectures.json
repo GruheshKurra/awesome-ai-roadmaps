@@ -5,6 +5,8 @@
   "title": "Mixture of Experts & Efficient LLM Architectures",
   "level": "Advanced",
   "tagline": "See how modern LLMs grow without getting slower: sparse mixture of experts, cheaper attention, linear attention, state space models, and hybrids.",
+  "intro": "Learn how modern language models add parameters while keeping the compute per token low, and how attention is made cheaper or replaced. It is for people who have finished LLMs from Scratch and can read PyTorch. You start with sparse mixture of experts: routers, top-k gating and load balancing, then Switch Transformers, token routing in code and Mixtral line by line. A Stanford lecture covers MoE in real models, then expert parallelism across GPUs. The second half covers grouped-query, latent and sparse attention, linear attention, Mamba state space models and a hybrid, and ends with how DeepSeek-V3 combines several of these ideas. It takes about 7 hours of video.",
+  "description": "Learn mixture of experts, Mixtral, DeepSeek-V3, grouped-query and linear attention, and Mamba state space models from free videos.",
   "prereqs": "LLMs from Scratch. Run, Serve & Scale AI helps for the parallelism step. The step 2 repo needs only PyTorch and falls back to the CPU.",
   "steps": [
     {
