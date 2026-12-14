@@ -5,7 +5,7 @@
   "title": "Generative AI: Images & Video",
   "level": "Intermediate",
   "tagline": "How machines create images and video: VAEs, GANs, diffusion, latent diffusion, and flow matching.",
-  "prereqs": "Deep Learning.",
+  "prereqs": "Deep Learning. Step 9's repo needs the 4 GB Stable Diffusion v1.5 checkpoint and runs on the CPU unless you switch on CUDA or MPS. Step 10's standalone notebook trains on 2D points on a CPU. ComfyUI (step 12) needs a GPU: NVIDIA, AMD, Intel Arc or Apple Silicon.",
   "steps": [
     {
       "title": "Variational autoencoders",
@@ -18,14 +18,14 @@
       "why": "A generator and a critic, trained against each other."
     },
     {
-      "title": "How AI images and videos work",
-      "video": "iv-5mZ_9CPY",
-      "why": "The best visual explanation of diffusion there is."
-    },
-    {
       "title": "How image generators work",
       "video": "1CIpzeNxIhU",
       "why": "Noise in, picture out, explained simply."
+    },
+    {
+      "title": "How AI images and videos work",
+      "video": "iv-5mZ_9CPY",
+      "why": "CLIP, DDPM and DDIM sampling, and classifier-free guidance, animated."
     },
     {
       "title": "DDPM, animated",
@@ -53,17 +53,19 @@
     {
       "title": "Code Stable Diffusion from scratch",
       "video": "ZBKpAp_6TGI",
-      "why": "The full model, every component, in PyTorch."
+      "why": "Build every Stable Diffusion v1.5 part in PyTorch, then load the official weights.",
+      "repo": "hkproj/pytorch-stable-diffusion"
     },
     {
       "title": "Flow matching vs. diffusion",
       "video": "firXjwZ_6KI",
-      "why": "The newer training recipe behind today's image models."
+      "why": "Training and sampling for diffusion and flow matching, compared side by side.",
+      "repo": "facebookresearch/flow_matching"
     },
     {
       "title": "How video generation works",
       "video": "Y5zHHoLrvAE",
-      "why": "From images to consistent motion."
+      "why": "Video diffusion: text guidance, avoiding flicker between frames, and latent compression."
     },
     {
       "title": "ComfyUI",
