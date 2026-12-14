@@ -5,6 +5,8 @@
   "title": "Generative AI: Images & Video",
   "level": "Intermediate",
   "tagline": "How machines create images and video: VAEs, GANs, diffusion, latent diffusion, and flow matching.",
+  "intro": "Learn how image and video generators turn random noise and a text prompt into pictures and clips. It is for people who have finished Deep Learning and can read PyTorch. You start with variational autoencoders and GANs, then build intuition for diffusion with two explainers; the second covers CLIP text embeddings and classifier-free guidance. Next you work through the DDPM math, train a small diffusion model, and see why Stable Diffusion runs in a compressed latent space, then run its pipeline in code. A five-hour session codes Stable Diffusion v1.5 from scratch. The last steps compare flow matching with diffusion, explain video generation, and build image workflows in ComfyUI. It takes about 9 hours of video.",
+  "description": "Learn VAEs, GANs, diffusion, Stable Diffusion, flow matching and AI video generation from free videos, with PyTorch to code along.",
   "prereqs": "Deep Learning. Step 9's repo needs the 4 GB Stable Diffusion v1.5 checkpoint and runs on the CPU unless you switch on CUDA or MPS. Step 10's standalone notebook trains on 2D points on a CPU. ComfyUI (step 12) needs a GPU: NVIDIA, AMD, Intel Arc or Apple Silicon.",
   "steps": [
     {

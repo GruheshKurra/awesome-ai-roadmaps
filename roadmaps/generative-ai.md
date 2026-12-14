@@ -22,6 +22,10 @@ Level: **Intermediate** · 12 steps · 9h 21m of video · Prerequisites: [Deep L
 | 11 | <a href="https://www.youtube.com/watch?v=Y5zHHoLrvAE"><img src="https://i.ytimg.com/vi/Y5zHHoLrvAE/mqdefault.jpg" width="200" alt="How video generation works"></a> | **How video generation works**<br>[How do AI video generation models work?](https://www.youtube.com/watch?v=Y5zHHoLrvAE)<br><sub>Google for Developers · 12 min</sub><br>Video diffusion: text guidance, avoiding flicker between frames, and latent compression. |  |
 | 12 | <a href="https://www.youtube.com/watch?v=23VkGD-4uwk"><img src="https://i.ytimg.com/vi/23VkGD-4uwk/mqdefault.jpg" width="200" alt="ComfyUI"></a> | **ComfyUI**<br>[How to use ComfyUI for beginners.](https://www.youtube.com/watch?v=23VkGD-4uwk)<br><sub>Sebastian Kamph · 39 min</sub><br>Build image-generation workflows visually. | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)<br><sub>★ 151.3k</sub> |
 
+## About this roadmap
+
+Learn how image and video generators turn random noise and a text prompt into pictures and clips. It is for people who have finished Deep Learning and can read PyTorch. You start with variational autoencoders and GANs, then build intuition for diffusion with two explainers; the second covers CLIP text embeddings and classifier-free guidance. Next you work through the DDPM math, train a small diffusion model, and see why Stable Diffusion runs in a compressed latent space, then run its pipeline in code. A five-hour session codes Stable Diffusion v1.5 from scratch. The last steps compare flow matching with diffusion, explain video generation, and build image workflows in ComfyUI. It takes about 9 hours of video.
+
 ## Build it
 
 - Train a VAE on MNIST and render a grid walking through its latent space.
