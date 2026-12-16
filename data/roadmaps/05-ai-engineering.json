@@ -45,8 +45,7 @@
     {
       "title": "RAG from scratch",
       "video": "sVcwVQRHIc8",
-      "why": "Indexing, retrieval, and generation, built step by step.",
-      "repo": "langchain-ai/rag-from-scratch"
+      "why": "Indexing, retrieval, and generation, built step by step."
     },
     {
       "title": "Hybrid search and reranking",
