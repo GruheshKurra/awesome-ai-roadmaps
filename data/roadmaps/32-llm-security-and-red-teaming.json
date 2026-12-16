@@ -5,6 +5,8 @@
   "title": "LLM Security & Red Teaming",
   "level": "Intermediate",
   "tagline": "Learn how LLM apps get attacked, from prompt injection and jailbreaks to data extraction and poisoning, then test and defend your own.",
+  "intro": "Learn how LLM applications get attacked, and how to test and defend them. It is for people who have built an LLM app or followed AI Engineering. You start with the OWASP Top 10 for LLMs, then prompt injection, jailbreaks, optimized adversarial suffixes, and real indirect injections where web pages and documents hijack an assistant. Next come training-data extraction and backdoored sleeper-agent models. The defensive half covers design patterns that limit what an agent can do after reading untrusted text, NeMo Guardrails, red teaming with PyRIT and garak, and Anthropic's Constitutional Classifiers. Code-along repos include a deliberately vulnerable agent to inject and the paper authors' GPT-2 extraction script. It takes about five and a half hours of video.",
+  "description": "Learn how LLM apps get attacked, from prompt injection and jailbreaks to data extraction and backdoors, and how to red team and defend them.",
   "prereqs": "AI Engineering. AI Agents & MCP helps for the agent and tool-use steps. The vulnerable agent in step 2 needs an OpenAI API key or Ollama with a model that handles ReAct prompts (its README suggests mistral-nemo, about 7 GB). Step 6's script downloads GPT-2 XL (about 6 GB) and runs on CPU slowly, so start with a small --N.",
   "steps": [
     {

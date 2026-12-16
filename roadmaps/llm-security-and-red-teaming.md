@@ -22,6 +22,10 @@ Level: **Intermediate** · 12 steps · 5h 27m of video · Prerequisites: [AI Eng
 | 11 | <a href="https://www.youtube.com/watch?v=f713_sFqItY"><img src="https://i.ytimg.com/vi/f713_sFqItY/mqdefault.jpg" width="200" alt="Scan a model with garak"></a> | **Scan a model with garak**<br>[LLM Vulnerability Scanning with garak. Tutorial: Test your own chat bots!](https://www.youtube.com/watch?v=f713_sFqItY)<br><sub>Embrace The Red · 19 min</sub><br>Run garak's probes against your own chatbot and read the report. | [NVIDIA/garak](https://github.com/NVIDIA/garak)<br><sub>★ 10.5k</sub> |
 | 12 | <a href="https://www.youtube.com/watch?v=BaNXYqcfDyo"><img src="https://i.ytimg.com/vi/BaNXYqcfDyo/mqdefault.jpg" width="200" alt="Defending against jailbreaks"></a> | **Defending against jailbreaks**<br>[Defending against AI jailbreaks](https://www.youtube.com/watch?v=BaNXYqcfDyo)<br><sub>Anthropic · 1h 15m</sub><br>Anthropic researchers on classifier defenses and their red-teaming results. |  |
 
+## About this roadmap
+
+Learn how LLM applications get attacked, and how to test and defend them. It is for people who have built an LLM app or followed AI Engineering. You start with the OWASP Top 10 for LLMs, then prompt injection, jailbreaks, optimized adversarial suffixes, and real indirect injections where web pages and documents hijack an assistant. Next come training-data extraction and backdoored sleeper-agent models. The defensive half covers design patterns that limit what an agent can do after reading untrusted text, NeMo Guardrails, red teaming with PyRIT and garak, and Anthropic's Constitutional Classifiers. Code-along repos include a deliberately vulnerable agent to inject and the paper authors' GPT-2 extraction script. It takes about five and a half hours of video.
+
 ## Build it
 
 - Build a small RAG chatbot, plant an indirect prompt injection in one document, and show the attack and a fix.
