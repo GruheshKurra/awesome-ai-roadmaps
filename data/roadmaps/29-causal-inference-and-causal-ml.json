@@ -13,9 +13,9 @@
       "why": "Why correlation misleads and what causal questions look like."
     },
     {
-      "title": "A brief introduction to causal inference",
+      "title": "Simpson's paradox",
       "video": "DXBPtpBhGqo",
-      "why": "Brady Neal's course overview: confounding, interventions, and the big picture."
+      "why": "See how a trend can reverse when you combine groups. Start at 3:00."
     },
     {
       "title": "Potential outcomes",
@@ -35,22 +35,24 @@
     {
       "title": "Causal effects from graphs",
       "video": "ASU5HG5EqTM",
-      "why": "Backdoor and front-door criteria for handling unobserved confounders."
+      "why": "Check when backdoor adjustment or a front-door mediator can identify a causal effect."
     },
     {
       "title": "Propensity score matching",
       "video": "ACVyPp1Fy6Y",
-      "why": "Compare treated and untreated units that were equally likely to be treated."
+      "why": "Match people with similar treatment probabilities. Unmeasured confounding can still bias the estimate.",
+      "repo": "py-why/dowhy"
     },
     {
       "title": "Instrumental variables",
       "video": "eoJUPd6104Q",
-      "why": "Use a variable that shifts treatment but not the outcome directly."
+      "why": "Use a school lottery to examine instrument relevance, independence and the exclusion restriction.",
+      "repo": "bashtage/linearmodels"
     },
     {
       "title": "Difference-in-differences",
       "video": "2nDgrNP7XSE",
-      "why": "Compare changes over time between a treated and a control group."
+      "why": "Compare changes across groups, assuming their trends would have been parallel without treatment."
     },
     {
       "title": "Causal inference in Python",
@@ -77,7 +79,7 @@
   ],
   "projects": [
     "Draw a causal graph for a question you care about, list which variables to adjust for, and defend each choice in a short README.",
-    "Estimate the effect of job training on earnings with propensity score matching and compare it with a naive difference in means.",
+    "Use DoWhy to match job trainees with nonparticipants. Compare earnings gaps before and after matching, then check whether the groups have similar prior earnings.",
     "Use EconML on a public marketing or uplift dataset to find which customer groups respond most to a treatment."
   ]
 }
