@@ -4,7 +4,9 @@
   "added": "2026-11-04",
   "title": "Causal Inference & Causal ML",
   "level": "Intermediate",
-  "tagline": "Go from 'X is correlated with Y' to 'X causes Y': potential outcomes, causal graphs, matching, natural experiments, and machine learning for treatment effects.",
+  "tagline": "When can you estimate cause and effect from observational data? Learn to draw causal graphs, choose a comparison group and test your reasoning in Python.",
+  "intro": "Did a job training programme raise earnings, or did people who signed up already earn more? If you know regression and basic probability, start by drawing a graph of what might influence both enrolment and pay. Then use propensity score matching to compare people with similar chances of joining. A school lottery illustrates a different approach when people choose whether to accept an offer. The final lessons cover how treatment effects can vary across groups, double machine learning and causal discovery. The 13 videos take 4 hours and 13 minutes.",
+  "description": "Learn causal inference in Python with 13 free videos on causal graphs, propensity score matching, instrumental variables and double machine learning.",
   "prereqs": "Machine Learning. Comfort with regression and basic probability from Python & Math for AI.",
   "steps": [
     {
