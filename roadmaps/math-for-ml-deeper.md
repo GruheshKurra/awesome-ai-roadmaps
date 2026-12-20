@@ -24,6 +24,10 @@ Level: **Intermediate** · 14 steps · 3h 06m of video · Prerequisites: [Python
 | 13 | <a href="https://www.youtube.com/watch?v=zeJD6dqJ5lo"><img src="https://i.ytimg.com/vi/zeJD6dqJ5lo/mqdefault.jpg" width="200" alt="The central limit theorem"></a> | **The central limit theorem**<br>[But what is the Central Limit Theorem?](https://www.youtube.com/watch?v=zeJD6dqJ5lo)<br><sub>3Blue1Brown · 31 min</sub><br>Why sums of many independent random variables tend toward a normal shape. |  |
 | 14 | <a href="https://www.youtube.com/watch?v=ErfnhcEV1O8"><img src="https://i.ytimg.com/vi/ErfnhcEV1O8/mqdefault.jpg" width="200" alt="Entropy, cross-entropy, and KL divergence"></a> | **Entropy, cross-entropy, and KL divergence**<br>[A Short Introduction to Entropy, Cross-Entropy and KL-Divergence](https://www.youtube.com/watch?v=ErfnhcEV1O8)<br><sub>Aurélien Géron · 11 min</sub><br>Measure surprise and mismatch between distributions; cross-entropy is the usual classification loss. |  |
 
+## About this roadmap
+
+Machine learning papers lean on a handful of ideas that a first maths course often skips. If you already know vectors, matrices, derivatives and the normal distribution, this path fills that gap in 14 short videos lasting 3 hours and 6 minutes. It moves from span, bases and the singular value decomposition, through Jacobians, Hessians and Taylor series, to convexity and Lagrange multipliers. It ends with covariance, the multivariate Gaussian, the central limit theorem and KL divergence. Afterwards you can read the notation in many ML papers with less guesswork, and check a hand-derived Jacobian against autograd.
+
 ## Build it
 
 - Compress a photo with NumPy's SVD at several ranks and plot quality against storage size.
