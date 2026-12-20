@@ -36,7 +36,8 @@
     {
       "title": "The Jacobian matrix",
       "video": "bohL918kXQk",
-      "why": "All partial derivatives of a vector function in one matrix."
+      "why": "All partial derivatives in one matrix; compute one with jacfwd in JAX's Autodiff Cookbook.",
+      "repo": "jax-ml/jax"
     },
     {
       "title": "The Hessian matrix",
@@ -72,12 +73,12 @@
     {
       "title": "The central limit theorem",
       "video": "zeJD6dqJ5lo",
-      "why": "Why sums of random things look normal."
+      "why": "Why sums of many independent random variables tend toward a normal shape."
     },
     {
       "title": "Entropy, cross-entropy, and KL divergence",
       "video": "ErfnhcEV1O8",
-      "why": "The information theory behind the most common loss function."
+      "why": "Measure surprise and mismatch between distributions; cross-entropy is the usual classification loss."
     }
   ],
   "projects": [
