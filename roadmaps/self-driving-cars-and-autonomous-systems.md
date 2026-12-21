@@ -23,6 +23,10 @@ Level: **Advanced** · 13 steps · 8h 00m of video · Prerequisites: [Deep Learn
 | 12 | <a href="https://www.youtube.com/watch?v=0jQnNxaqiSU"><img src="https://i.ytimg.com/vi/0jQnNxaqiSU/mqdefault.jpg" width="200" alt="Simulation"></a> | **Simulation**<br>[[08] Simulation (Waabi CVPR 24 Tutorial on Self-Driving Cars)](https://www.youtube.com/watch?v=0jQnNxaqiSU)<br><sub>Waabi · 53 min</sub><br>Test driving software in simulated worlds before it reaches the road. | [carla-simulator/carla](https://github.com/carla-simulator/carla)<br><sub>★ 14.9k</sub> |
 | 13 | <a href="https://www.youtube.com/watch?v=nNU6ipme878"><img src="https://i.ytimg.com/vi/nNU6ipme878/mqdefault.jpg" width="200" alt="How openpilot controls a real car"></a> | **How openpilot controls a real car**<br>[How Do We Control The Car? \| COMMA_CON](https://www.youtube.com/watch?v=nNU6ipme878)<br><sub>comma · 41 min</sub><br>comma's engineer on sending steering and speed commands to stock cars. | [commaai/openpilot](https://github.com/commaai/openpilot)<br><sub>★ 66.4k</sub> |
 
+## About this roadmap
+
+Learn how a self-driving car works, from its sensors to the software that steers it. It is for people who have finished Deep Learning and Computer Vision. You start with the classic autonomy stack: cameras, lidar and radar, Kalman filters, and localization on HD maps, then 3D perception, bird's-eye-view fusion and motion forecasting. Next come motion planning and control, imitation learning from human driving, and the case for end-to-end models that replace the hand-built stack. It ends with simulation and how openpilot sends steering and speed commands to stock cars. Eight of the 13 steps are Waabi CVPR tutorial talks. It takes about 8 hours of video.
+
 ## Build it
 
 - Implement a 1D and then 2D Kalman filter that tracks a simulated car from noisy GPS readings.
