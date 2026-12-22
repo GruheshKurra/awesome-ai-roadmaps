@@ -24,6 +24,10 @@ Level: **Intermediate** · 14 steps · 4h 53m of video · Prerequisites: Basic M
 | 13 | <a href="https://www.youtube.com/watch?v=JAcwtV_bFp4"><img src="https://i.ytimg.com/vi/JAcwtV_bFp4/mqdefault.jpg" width="200" alt="AI control"></a> | **AI control**<br>[The Hard Problem of Controlling Powerful AI Systems - Computerphile](https://www.youtube.com/watch?v=JAcwtV_bFp4)<br><sub>Computerphile · 21 min</sub><br>Get useful work from a model you distrust, using trusted monitors, resampling and human audits. | [UKGovernmentBEIS/control-arena](https://github.com/UKGovernmentBEIS/control-arena)<br><sub>★ 299</sub> |
 | 14 | <a href="https://www.youtube.com/watch?v=pO8IcIqhHuk"><img src="https://i.ytimg.com/vi/pO8IcIqhHuk/mqdefault.jpg" width="200" alt="Dangerous capability evaluations"></a> | **Dangerous capability evaluations**<br>[Dangerous Capability Evals: Basis for Frontier Safety \| Mary Phuong (Google DeepMind)](https://www.youtube.com/watch?v=pO8IcIqhHuk)<br><sub>FAR․AI · 15 min</sub><br>DeepMind's cyber, persuasion, self-proliferation and self-reasoning tests; the repo runs several of them. | [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals)<br><sub>★ 790</sub> |
 
+## About this roadmap
+
+Learn why capable AI systems can pursue the wrong goals, and how researchers study and limit that risk. It is for people who know basic machine learning and want the core ideas before reading papers. You start with the classic arguments: orthogonality, instrumental convergence and the stop button problem. Then come systems that exploit badly written objectives, and models that learn goals nobody chose. The second half covers language models: constitutional AI, scalable oversight, sleeper agents and alignment faking. It ends with AI control, which plans for a model you cannot trust, and with tests for dangerous capabilities. Three of the last four steps come with a code repo. It takes about 5 hours of video.
+
 ## Build it
 
 - Write one page explaining specification gaming with three real examples and one fix for each.

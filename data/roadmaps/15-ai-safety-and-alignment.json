@@ -6,6 +6,8 @@
   "level": "Intermediate",
   "tagline": "Why powerful AI can go wrong and what researchers do about it: specification gaming, inner alignment, deception, oversight, and evals.",
   "prereqs": "Basic ML helps. Reinforcement Learning is useful context. The control and evaluation repos need Python, Docker and a model to test, usually through a paid API. The alignment faking notebook defaults to an older Claude model, so set a current one and expect different results.",
+  "description": "Learn AI safety and alignment from free videos: specification gaming, inner alignment, scalable oversight, alignment faking, AI control and evals.",
+  "intro": "Learn why capable AI systems can pursue the wrong goals, and how researchers study and limit that risk. It is for people who know basic machine learning and want the core ideas before reading papers. You start with the classic arguments: orthogonality, instrumental convergence and the stop button problem. Then come systems that exploit badly written objectives, and models that learn goals nobody chose. The second half covers language models: constitutional AI, scalable oversight, sleeper agents and alignment faking. It ends with AI control, which plans for a model you cannot trust, and with tests for dangerous capabilities. Three of the last four steps come with a code repo. It takes about 5 hours of video.",
   "steps": [
     {
       "title": "Intro to AI safety",
