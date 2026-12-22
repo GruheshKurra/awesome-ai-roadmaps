@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Bayesian ML & Probabilistic Programming",
   "level": "Advanced",
+  "topic": "Core ML",
   "tagline": "Reason with uncertainty: priors and posteriors, MCMC, PyMC, hierarchical models, Gaussian processes, variational inference, and Bayesian deep learning.",
   "prereqs": "Machine Learning and Math for ML, Deeper (probability distributions, MLE, the multivariate Gaussian, KL divergence).",
   "steps": [

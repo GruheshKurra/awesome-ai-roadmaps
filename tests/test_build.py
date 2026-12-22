@@ -3,7 +3,9 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build import intro_errors, prose_errors  # noqa: E402
+from build import intro_errors, load, load_extras, prose_errors  # noqa: E402
+from core import TOPICS, extras_errors, prerequisites, project_id  # noqa: E402
+from pages import layout_map  # noqa: E402
 
 GOOD = "Learn classical computer vision with OpenCV, from filters and edges to SIFT and panoramas."
 
@@ -79,6 +81,37 @@ class IntroTest(unittest.TestCase):
                 self.assertEqual(intro_errors(r), [])
                 self.assertNotEqual(prose_errors(r), [])
 
+
+class ExtrasTest(unittest.TestCase):
+    Q = {"id": "a", "topic": "ML", "level": "Easy", "q": "Why?", "a": "Because.", "roadmap": "ml"}
+    D = {"slug": "d", "title": "D", "tagline": "t", "try": ["x"], "how": "h", "roadmaps": ["ml"]}
+
+    def test_good_data_passes(self):
+        self.assertEqual(extras_errors([self.Q], [self.D], {"ml"}), [])
+
+    def test_bad_data_fails(self):
+        self.assertTrue(extras_errors([self.Q, self.Q], [], {"ml"}))
+        self.assertTrue(extras_errors([{**self.Q, "roadmap": "gone"}], [], {"ml"}))
+        self.assertTrue(extras_errors([{**self.Q, "level": "Tricky"}], [], {"ml"}))
+        self.assertTrue(extras_errors([], [{**self.D, "roadmaps": ["gone"]}], {"ml"}))
+
+    def test_longest_title_wins(self):
+        roadmaps = [{"slug": "ml", "title": "Machine Learning", "order": 1, "prereqs": "None."},
+                    {"slug": "qml", "title": "Quantum Machine Learning", "order": 2, "prereqs": "Machine Learning."},
+                    {"slug": "x", "title": "X", "order": 3, "prereqs": "Quantum Machine Learning helps."}]
+        self.assertEqual(prerequisites(roadmaps), {"ml": [], "qml": ["ml"], "x": ["qml"]})
+
+    def test_real_data(self):
+        roadmaps, _, _ = load()
+        load_extras(roadmaps)
+        self.assertEqual({r["topic"] for r in roadmaps}, set(TOPICS))
+        spots = layout_map(roadmaps)["spots"]
+        self.assertEqual(len(set(spots.values())), len(roadmaps))
+        for r in roadmaps:
+            for n in r["needs"]:
+                self.assertLess(spots[n][0], spots[r["slug"]][0], f"{n} must sit left of {r['slug']}")
+        ids = [project_id(r["slug"], p) for r in roadmaps for p in r["projects"]]
+        self.assertEqual(len(ids), len(set(ids)))
 
 if __name__ == "__main__":
     unittest.main()

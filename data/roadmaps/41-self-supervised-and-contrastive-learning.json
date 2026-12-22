@@ -4,6 +4,7 @@
   "added": "2026-11-08",
   "title": "Self-Supervised & Contrastive Learning",
   "level": "Advanced",
+  "topic": "Core ML",
   "tagline": "How models learn strong features from unlabeled data: contrastive losses, SimCLR, BYOL, masked autoencoders, DINO through DINOv3, and JEPA's predict-the-representation idea.",
   "prereqs": "Deep Learning and Computer Vision, including vision transformers. Multimodal & Vision-Language Models covers CLIP, the image-text side of contrastive learning.",
   "steps": [

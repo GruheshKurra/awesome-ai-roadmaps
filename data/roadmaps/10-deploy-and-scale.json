@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Run, Serve & Scale AI",
   "level": "Advanced",
+  "topic": "Systems & Data",
   "tagline": "Get models into production and make them fast: Docker, MLOps, monitoring, quantization, vLLM, GPUs, and FSDP.",
   "prereqs": "Deep Learning. LLMs from Scratch for the inference steps.",
   "steps": [

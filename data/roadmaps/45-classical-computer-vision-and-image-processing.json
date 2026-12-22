@@ -4,6 +4,7 @@
   "added": "2026-11-29",
   "title": "Classical Computer Vision & Image Processing",
   "level": "Intermediate",
+  "topic": "Vision & Media",
   "tagline": "Image processing without neural networks: filters, edges, thresholds, lines, corners, SIFT features, panoramas, motion and HOG, with Python code in OpenCV and scikit-image.",
   "prereqs": "Python & Math for AI (NumPy, plus eigenvalues for corners and matrices for homographies). No deep learning needed.",
   "steps": [

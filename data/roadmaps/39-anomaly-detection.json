@@ -4,6 +4,7 @@
   "added": "2026-11-07",
   "title": "Anomaly Detection",
   "level": "Intermediate",
+  "topic": "Applied AI",
   "tagline": "Find the rare and the unusual: statistical outliers, distance and density methods, isolation forests, one-class SVMs, autoencoders, fraud with imbalanced data, and explaining why a point was flagged.",
   "prereqs": "Machine Learning. Deep Learning for the autoencoder step; Time Series & Forecasting helps there too.",
   "steps": [

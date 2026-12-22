@@ -4,6 +4,7 @@
   "added": "2026-11-06",
   "title": "3D Vision, NeRFs & Gaussian Splatting",
   "level": "Advanced",
+  "topic": "Vision & Media",
   "tagline": "Turn photos into 3D: camera geometry, stereo, structure from motion, depth networks, neural radiance fields, Gaussian splatting, and feed-forward reconstruction.",
   "prereqs": "Computer Vision. Python & Math for AI (linear algebra). Deep Learning for the NeRF and splatting code. Training steps want an NVIDIA GPU or a cloud GPU.",
   "steps": [

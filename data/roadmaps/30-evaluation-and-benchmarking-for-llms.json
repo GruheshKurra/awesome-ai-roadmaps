@@ -4,6 +4,7 @@
   "added": "2026-11-04",
   "title": "Evaluation & Benchmarking for LLMs",
   "level": "Intermediate",
+  "topic": "Language & LLMs",
   "tagline": "Measure language models and LLM apps properly: classic metrics, public benchmarks and leaderboards, LLM judges, error analysis, and open-source eval tools.",
   "prereqs": "AI Engineering. LLMs from Scratch helps for the perplexity step.",
   "steps": [

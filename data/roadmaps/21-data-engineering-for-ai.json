@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Data Engineering for AI",
   "level": "Intermediate",
+  "topic": "Systems & Data",
   "tagline": "Move, store, clean, and version the data that models learn from: SQL, Parquet, DuckDB, pipelines, labeling, and LLM-scale dataset curation.",
   "prereqs": "Python & Math for AI (Python and pandas basics). Machine Learning helps for the feature and labeling steps.",
   "steps": [

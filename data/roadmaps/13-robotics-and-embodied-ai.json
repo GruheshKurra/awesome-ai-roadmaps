@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Robotics & Embodied AI",
   "level": "Advanced",
+  "topic": "Robots & Worlds",
   "tagline": "Teach robots with data: robot learning basics, imitation learning, ACT, diffusion policies, vision-language-action models, and sim-to-real.",
   "prereqs": "Reinforcement Learning. Deep Learning. Hardware: step 9 wants a recent NVIDIA GPU or a cloud GPU; step 10 needs a physical SO-101 arm, so treat it as optional and use the ACT and Diffusion Policy steps with LeRobot simulation datasets instead.",
   "steps": [

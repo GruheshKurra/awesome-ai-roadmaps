@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "AI for Science",
   "level": "Intermediate",
+  "topic": "Applied AI",
   "tagline": "How AI is changing biology and chemistry: protein folding, AlphaFold, protein language models, protein design, molecules in Python, and AI weather models.",
   "prereqs": "Deep Learning (transformers help). Graph Neural Networks helps for the molecule steps. No biology background needed; step 1 covers it.",
   "steps": [

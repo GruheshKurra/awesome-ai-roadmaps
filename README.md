@@ -81,6 +81,16 @@ New here? Follow the path that matches your goal, or browse [all 45 roadmaps](#r
 | 44 | **[Classical AI: Search and Games](roadmaps/classical-ai-search-and-games.md)**<br><sub>Solving problems by searching instead of learning from data: route finding, local search, constraint solving, game trees and logic, the methods behind puzzle solvers and game bots.</sub> | Beginner | 13 | 5h 32m |
 | 45 | **[Classical Computer Vision & Image Processing](roadmaps/classical-computer-vision-and-image-processing.md)**<br><sub>Image processing without neural networks: filters, edges, thresholds, lines, corners, SIFT features, panoramas, motion and HOG, with Python code in OpenCV and scikit-image.</sub> | Intermediate | 14 | 5h 59m |
 
+## Practice
+
+<a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/"><img src=".github/assets/playground.gif" width="800" alt="Three demos running: a neural network separating a spiral, gradient descent finding a valley, and diffusion turning noise into the letters AI"></a>
+
+- **[Playground](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/):** 8 small demos that run in your browser. [Train a neural network](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/neural-network/), [Gradient descent](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/gradient-descent/), [Build a tokenizer](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/tokenizer/), [Attention, by hand](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/attention/), [Temperature, top-k and top-p](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/sampling/), [Convolution filters](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/convolution/), [K-means clustering](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/k-means/), [Diffusion, in two dimensions](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/diffusion/).
+- **[Interview questions](interview.md):** 64 ML and LLM questions with short answers, or [flashcards on the site](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/).
+- **[Project ideas](projects.md):** 135 things to build, by topic and level.
+- **[Study planner](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/):** your goal and your hours, turned into a weekly schedule.
+- **[Skill map](https://gruheshkurra.github.io/awesome-ai-roadmaps/map/):** which roadmap comes before which.
+
 ## Start right now
 
 The first five steps of **Python & Math for AI**. Click a thumbnail to watch.
@@ -120,12 +130,12 @@ The GitHub repos the roadmaps use most. Clone them and code along.
 - **Video first.** Every step is one YouTube video picked for clarity, not a course homepage or a playlist.
 - **Code along.** Where it helps, a step links the GitHub repo that goes with it.
 - **In order.** Steps build on each other. Follow a roadmap top to bottom.
-- **Build something.** Every roadmap ends with small projects. They make a better portfolio than certificates.
+- **Build something.** Every roadmap ends with small projects, and [all of them are listed here](projects.md).
 - **Checked.** A script verifies every video is still up and every repo still exists.
 
 ## Contributing
 
-Know a better video for a step, or found a dead link? [Open an issue](https://github.com/GruheshKurra/awesome-ai-roadmaps/issues/new/choose) or read [contributing.md](contributing.md).
+Know a better video for a step, or found a dead link? [Open an issue](https://github.com/GruheshKurra/awesome-ai-roadmaps/issues/new/choose) or read [contributing.md](contributing.md). Better interview answers and new demos are welcome too.
 
 ## Star history
 

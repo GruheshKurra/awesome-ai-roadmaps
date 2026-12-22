@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Graph Neural Networks",
   "level": "Advanced",
+  "topic": "Core ML",
   "tagline": "Learn from data shaped like networks: node embeddings, message passing, GCN, GAT, GraphSAGE, link prediction, and real uses.",
   "prereqs": "Deep Learning. Linear algebra helps.",
   "steps": [

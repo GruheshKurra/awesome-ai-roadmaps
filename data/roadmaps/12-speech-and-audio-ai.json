@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Speech & Audio AI",
   "level": "Intermediate",
+  "topic": "Vision & Media",
   "tagline": "How machines hear and speak: waveforms, spectrograms, speech recognition with Whisper, text-to-speech, audio codecs, and voice agents.",
   "prereqs": "Deep Learning. LLMs from Scratch helps for the later steps.",
   "steps": [

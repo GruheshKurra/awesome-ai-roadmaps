@@ -5,6 +5,15 @@
   const write = (slug, done) => {
     try { localStorage.setItem('progress:' + slug, JSON.stringify([...done])); } catch { /* private mode */ }
   };
+  // One count per day, for the activity chart on the progress page.
+  const logActivity = () => {
+    try {
+      const now = new Date(), day = new Date(now - now.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+      const log = JSON.parse(localStorage.getItem('activity') || '{}');
+      log[day] = (log[day] || 0) + 1;
+      localStorage.setItem('activity', JSON.stringify(log));
+    } catch { /* private mode */ }
+  };
   const paint = (root, done, total) => {
     const bar = root.querySelector('.progress span');
     const label = root.querySelector('.progress-label');
@@ -111,6 +120,7 @@
   boxes.forEach(box => box.addEventListener('change', () => {
     box.checked ? done.add(box.dataset.id) : done.delete(box.dataset.id);
     write(slug, done);
+    if (box.checked) logActivity();
     sync();
   }));
   page.querySelector('.reset')?.addEventListener('click', () => {

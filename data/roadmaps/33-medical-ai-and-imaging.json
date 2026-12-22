@@ -4,6 +4,7 @@
   "added": "2026-11-05",
   "title": "Medical AI & Imaging",
   "level": "Intermediate",
+  "topic": "Applied AI",
   "tagline": "Work with medical images and clinical data: DICOM, segmentation with U-Net, MONAI, and nnU-Net, pathology, foundation models, bias, and regulation.",
   "prereqs": "Deep Learning. Computer Vision helps for the segmentation steps. No medical background needed.",
   "steps": [

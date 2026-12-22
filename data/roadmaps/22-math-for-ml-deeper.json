@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Math for ML, Deeper",
   "level": "Intermediate",
+  "topic": "Core ML",
   "tagline": "The next layer of math behind ML papers: change of basis, SVD, Jacobians, Hessians, convexity, Lagrange multipliers, Gaussians, and KL divergence.",
   "intro": "Machine learning papers lean on a handful of ideas that a first maths course often skips. If you already know vectors, matrices, derivatives and the normal distribution, this path fills that gap in 14 short videos lasting 3 hours and 6 minutes. It moves from span, bases and the singular value decomposition, through Jacobians, Hessians and Taylor series, to convexity and Lagrange multipliers. It ends with covariance, the multivariate Gaussian, the central limit theorem and KL divergence. Afterwards you can read the notation in many ML papers with less guesswork, and check a hand-derived Jacobian against autograd.",
   "description": "Learn the math behind ML papers with 14 free videos on SVD, Jacobians, Hessians, convexity, Lagrange multipliers, Gaussians and KL divergence.",

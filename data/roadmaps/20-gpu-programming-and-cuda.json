@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "GPU Programming & CUDA",
   "level": "Advanced",
+  "topic": "Systems & Data",
   "tagline": "Understand why GPUs are fast and write your own kernels: CUDA basics, memory, tiled matmul, Triton, and FlashAttention.",
   "prereqs": "Deep Learning (PyTorch and attention basics). C or C++ basics help. Needs an NVIDIA GPU or a free Colab GPU.",
   "steps": [

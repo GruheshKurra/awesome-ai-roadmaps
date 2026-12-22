@@ -4,6 +4,7 @@
   "added": "2026-11-13",
   "title": "AI for Finance",
   "level": "Intermediate",
+  "topic": "Applied AI",
   "tagline": "Machine learning for markets and money: how quant firms work, portfolios and factors, honest backtesting, financial text, credit risk, and LLMs in finance. Education, not investment advice.",
   "prereqs": "Machine Learning and Python & Math for AI. Time Series & Forecasting helps.",
   "steps": [

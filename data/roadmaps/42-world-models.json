@@ -4,6 +4,7 @@
   "added": "2026-11-09",
   "title": "World Models",
   "level": "Advanced",
+  "topic": "Robots & Worlds",
   "tagline": "Models that learn how an environment responds to actions, then plan or train agents inside it: model-based RL, Dreamer, MuZero, Genie, world foundation models, and JEPA-style planning.",
   "prereqs": "Reinforcement Learning and Generative AI: Images & Video. Self-Supervised & Contrastive Learning helps for the JEPA steps.",
   "steps": [

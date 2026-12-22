@@ -13,17 +13,18 @@ Thanks for helping people learn AI. The easiest way to help is an [issue](https:
 
 Everything is generated from `data/`:
 
-- `data/roadmaps/NN-slug.json` holds one roadmap: title, level, tagline, prerequisites, steps (`title`, `video` ID, `why`, optional `repo`), and `projects`.
+- `data/roadmaps/NN-slug.json` holds one roadmap: title, level, tagline, prerequisites, steps (`title`, `video` ID, `why`, optional `repo`), and `projects`. `topic` places it on the skill map.
 - `data/meta.json` holds video titles, channels, lengths, and repo stars. Don't edit it by hand.
+- `data/questions.json` holds the interview questions, and `data/playground.json` the text around each demo (the demos are in `site/assets/playground.js`).
 - `data/upcoming.json` lists the roadmaps planned next.
 
 After changing a roadmap:
 
 ```sh
 python3 scripts/refresh_meta.py   # fetch details for new videos and refresh repo stars
-python3 scripts/build.py          # regenerate README.md, roadmaps/*.md, and the site in _site/
+python3 scripts/build.py          # regenerate the Markdown files and the site in _site/
 ```
 
-Preview the site with `python3 -m http.server --directory _site`. Don't edit `README.md` or `roadmaps/*.md` directly; CI fails if they don't match `data/`.
+Preview the site with `python3 -m http.server --directory _site`. Don't edit `README.md`, `interview.md`, `projects.md` or `roadmaps/*.md` directly; CI fails if they don't match `data/`.
 
 Run `python3 scripts/refresh_meta.py --all` now and then to re-check every video. It is slow on purpose so YouTube doesn't rate-limit you.

@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "AI Engineering",
   "level": "Beginner",
+  "topic": "Building with AI",
   "tagline": "Build real products on top of LLMs: prompting, APIs, structured output, RAG, evals, and local models.",
   "prereqs": "Basic Python. No ML background needed.",
   "description": "Build products on top of LLMs: prompting, APIs, structured output, RAG, hybrid search, evals and local models.",

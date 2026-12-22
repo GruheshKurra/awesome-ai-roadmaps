@@ -4,6 +4,7 @@
   "added": "2026-11-08",
   "title": "Document AI & OCR",
   "level": "Intermediate",
+  "topic": "Building with AI",
   "tagline": "Get text, tables, and fields out of scans and PDFs: image cleanup, classic OCR engines, handwriting recognition, layout-aware models, PDF-to-Markdown tools, and vision-language models that read pages directly.",
   "prereqs": "Machine Learning and Deep Learning. Computer Vision helps for the handwriting and layout steps. The last two steps run 3B-7B vision-language models, so use a GPU or Colab there.",
   "steps": [

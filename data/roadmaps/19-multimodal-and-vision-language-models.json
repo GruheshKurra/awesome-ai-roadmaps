@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Multimodal & Vision-Language Models",
   "level": "Advanced",
+  "topic": "Vision & Media",
   "tagline": "How models see and talk: CLIP, SigLIP, Flamingo, BLIP-2, LLaVA-style models, and building a vision-language model yourself.",
   "prereqs": "LLMs from Scratch. Computer Vision helps.",
   "steps": [

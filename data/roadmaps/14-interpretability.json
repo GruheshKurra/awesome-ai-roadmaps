@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "Interpretability",
   "level": "Advanced",
+  "topic": "Trust & Safety",
   "tagline": "Open the black box: circuits, superposition, sparse autoencoders, induction heads, grokking, and tracing what LLMs compute.",
   "prereqs": "LLMs from Scratch. Hardware: the circuit-tracer tutorial for step 12 uses Gemma-2 (2B) and runs on a free Colab GPU (15 GB), after you log in to Hugging Face and accept the Gemma license; to skip that setup, use its Neuronpedia web version.",
   "steps": [

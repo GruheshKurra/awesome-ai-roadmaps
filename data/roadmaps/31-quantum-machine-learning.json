@@ -4,6 +4,7 @@
   "added": "2026-11-05",
   "title": "Quantum Machine Learning",
   "level": "Advanced",
+  "topic": "Applied AI",
   "tagline": "Learn qubits, gates, and circuits, then train variational circuits, quantum classifiers, and quantum kernels, and see where the limits are.",
   "prereqs": "Machine Learning and Python & Math for AI (vectors, matrices, complex numbers help). No physics background needed.",
   "steps": [

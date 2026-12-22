@@ -4,6 +4,7 @@
   "added": "2026-11-03",
   "title": "AI Safety & Alignment",
   "level": "Intermediate",
+  "topic": "Trust & Safety",
   "tagline": "Why powerful AI can go wrong and what researchers do about it: specification gaming, inner alignment, deception, oversight, and evals.",
   "prereqs": "Basic ML helps. Reinforcement Learning is useful context. The control and evaluation repos need Python, Docker and a model to test, usually through a paid API. The alignment faking notebook defaults to an older Claude model, so set a current one and expect different results.",
   "description": "Learn AI safety and alignment from free videos: specification gaming, inner alignment, scalable oversight, alignment faking, AI control and evals.",
