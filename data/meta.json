@@ -315,6 +315,11 @@
    "channel": "Anyscale",
    "seconds": 1927
   },
+  "5mco9zAamRk": {
+   "title": "How to Align AI: Put It in a Sandwich",
+   "channel": "Rational Animations",
+   "seconds": 885
+  },
   "5peQThvQmQk": {
    "title": "Learn Apache Airflow in 10 Minutes | High-Paying Skills for Data Engineers",
    "channel": "Darshil Parmar",
@@ -939,6 +944,11 @@
    "title": "How does Stable Diffusion work? – Latent Diffusion Models EXPLAINED",
    "channel": "AI Coffee Break with Letitia",
    "seconds": 796
+  },
+  "JAcwtV_bFp4": {
+   "title": "The Hard Problem of Controlling Powerful AI Systems - Computerphile",
+   "channel": "Computerphile",
+   "seconds": 1281
   },
   "JI8saFjK84o": {
    "title": "C4W2L10 Data Augmentation",
@@ -2843,15 +2853,15 @@
  },
  "repos": {
   "ARENA-education/ARENA_materials": {
-   "stars": 1473,
+   "stars": 1478,
    "description": ""
   },
   "ArthurBrussee/brush": {
-   "stars": 5565,
+   "stars": 5590,
    "description": "3D Reconstruction for all"
   },
   "AtsushiSakai/PythonRobotics": {
-   "stars": 31157,
+   "stars": 31170,
    "description": "Python sample codes and textbook for robotics algorithms."
   },
   "AviSoori1x/makeMoE": {
@@ -2859,23 +2869,23 @@
    "description": "From scratch implementation of a sparse mixture of experts language model inspired by Andrej Karpathy's makemore :)"
   },
   "Comfy-Org/ComfyUI": {
-   "stars": 152240,
+   "stars": 152474,
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world."
   },
   "DLR-RM/stable-baselines3": {
-   "stars": 14142,
+   "stars": 14149,
    "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. "
   },
   "Dao-AILab/flash-attention": {
-   "stars": 25466,
+   "stars": 25468,
    "description": "Fast and memory-efficient exact attention"
   },
   "DataTalksClub/mlops-zoomcamp": {
-   "stars": 15681,
+   "stars": 15685,
    "description": "Free MLOps course from DataTalks.Club. Register here 👇🏼 to get notified about the next cohort"
   },
   "DepthAnything/Depth-Anything-V2": {
-   "stars": 9374,
+   "stars": 9387,
    "description": "[NeurIPS 2024] Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation"
   },
   "DoubleML/doubleml-for-py": {
@@ -2887,31 +2897,31 @@
    "description": "Tutorials and examples showing how to train and deploy Ultralytics YOLO models"
   },
   "EleutherAI/lm-evaluation-harness": {
-   "stars": 14713,
+   "stars": 14728,
    "description": "A framework for few-shot evaluation of language models."
   },
   "Farama-Foundation/Gymnasium": {
-   "stars": 12932,
+   "stars": 12938,
    "description": "A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym)"
   },
   "GokuMohandas/Made-With-ML": {
-   "stars": 50474,
+   "stars": 50482,
    "description": "Learn how to develop, deploy and iterate on production-grade ML applications."
   },
   "HKUDS/LightRAG": {
-   "stars": 41248,
+   "stars": 41269,
    "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation"
   },
   "HumanSignal/label-studio": {
-   "stars": 28903,
+   "stars": 28910,
    "description": "Label Studio is a multi-type data labeling and annotation tool with standardized output format"
   },
   "JaidedAI/EasyOCR": {
-   "stars": 30240,
+   "stars": 30241,
    "description": "Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc."
   },
   "MIC-DKFZ/nnUNet": {
-   "stars": 9155,
+   "stars": 9182,
    "description": ""
   },
   "MaximeVandegar/Papers-in-100-Lines-of-Code": {
@@ -2919,19 +2929,19 @@
    "description": "Implementation of papers in 100 lines of code."
   },
   "NVIDIA/garak": {
-   "stars": 11082,
+   "stars": 12263,
    "description": "the LLM vulnerability scanner"
   },
   "NirDiamant/RAG_Techniques": {
-   "stars": 30791,
+   "stars": 30816,
    "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial."
   },
   "Nixtla/neuralforecast": {
-   "stars": 4354,
+   "stars": 4360,
    "description": "Scalable and user friendly neural :brain: forecasting algorithms."
   },
   "Nixtla/statsforecast": {
-   "stars": 5036,
+   "stars": 5037,
    "description": "Lightning ⚡️ fast forecasting with statistical and econometric models."
   },
   "OpenStitching/stitching": {
@@ -2939,15 +2949,15 @@
    "description": "A Python package for fast and robust Image Stitching"
   },
   "PennyLaneAI/pennylane": {
-   "stars": 3564,
+   "stars": 3566,
    "description": "PennyLane is an open-source quantum software platform for quantum computing, quantum machine learning, and quantum chemistry. Create meaningful quantum algorithms, from inspiration to implementation."
   },
   "Physical-Intelligence/openpi": {
-   "stars": 15058,
+   "stars": 15073,
    "description": ""
   },
   "Project-MONAI/MONAI": {
-   "stars": 8928,
+   "stars": 8927,
    "description": "AI Toolkit for Healthcare Imaging"
   },
   "ProsusAI/finBERT": {
@@ -2955,11 +2965,11 @@
    "description": "Financial Sentiment Analysis with BERT"
   },
   "Qiskit/qiskit": {
-   "stars": 8073,
+   "stars": 8071,
    "description": "Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives."
   },
   "RUCAIBox/RecBole": {
-   "stars": 4640,
+   "stars": 4641,
    "description": "A unified, comprehensive and efficient recommendation library"
   },
   "ReversecLabs/damn-vulnerable-llm-agent": {
@@ -2967,11 +2977,11 @@
    "description": ""
   },
   "RosettaCommons/RFdiffusion": {
-   "stars": 3169,
+   "stars": 3170,
    "description": "Code for running RFdiffusion"
   },
   "SWE-agent/mini-swe-agent": {
-   "stars": 10715,
+   "stars": 10787,
    "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!"
   },
   "ShawhinT/YouTube-Blog": {
@@ -2979,31 +2989,39 @@
    "description": "Codes to complement YouTube videos and blog posts on Medium."
   },
   "TransformerLensOrg/TransformerLens": {
-   "stars": 4183,
+   "stars": 4186,
    "description": "A library for mechanistic interpretability of GPT-style language models"
   },
+  "UKGovernmentBEIS/control-arena": {
+   "stars": 299,
+   "description": "ControlArena is a collection of settings, model organisms and protocols - for running control experiments."
+  },
   "UKGovernmentBEIS/inspect_ai": {
-   "stars": 3593,
+   "stars": 3606,
    "description": "Inspect: A framework for large language model evaluations"
   },
+  "UKGovernmentBEIS/inspect_evals": {
+   "stars": 790,
+   "description": "Collection of evals for Inspect AI"
+  },
   "ageron/handson-ml3": {
-   "stars": 14714,
+   "stars": 14722,
    "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, Keras and TensorFlow 2."
   },
   "aimacode/aima-python": {
-   "stars": 8910,
+   "stars": 8913,
    "description": "Python implementations of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\""
   },
   "allenai/olmocr": {
-   "stars": 19875,
+   "stars": 19878,
    "description": "Toolkit for linearizing PDFs for LLM datasets/training"
   },
   "amazon-science/chronos-forecasting": {
-   "stars": 6601,
+   "stars": 6607,
    "description": "Chronos: Pretrained Models for Time Series Forecasting"
   },
   "apache/airflow": {
-   "stars": 48001,
+   "stars": 48038,
    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows"
   },
   "arviz-devs/arviz": {
@@ -3011,7 +3029,7 @@
    "description": "Exploratory analysis of Bayesian models with Python"
   },
   "bashtage/linearmodels": {
-   "stars": 1098,
+   "stars": 1099,
    "description": "Additional linear models including instrumental variable and panel data models that are missing from statsmodels."
   },
   "bayesian-optimization/BayesianOptimization": {
@@ -3023,35 +3041,35 @@
    "description": "Tutorials on implementing a few sequence-to-sequence (seq2seq) models with PyTorch and TorchText."
   },
   "bowang-lab/MedSAM": {
-   "stars": 4472,
+   "stars": 4471,
    "description": "Segment Anything in Medical Images"
   },
   "carla-simulator/carla": {
-   "stars": 14871,
+   "stars": 14881,
    "description": "Open-source simulator for autonomous driving research."
   },
   "chiphuyen/aie-book": {
-   "stars": 18722,
+   "stars": 18743,
    "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)"
   },
   "cleanlab/cleanlab": {
-   "stars": 11795,
+   "stars": 11796,
    "description": "Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels."
   },
   "codebasics/nlp-tutorials": {
-   "stars": 341,
+   "stars": 340,
    "description": "Tutorials For Beginners For Natural Language Processing"
   },
   "colmap/colmap": {
-   "stars": 13495,
+   "stars": 13512,
    "description": "COLMAP - Structure-from-Motion and Multi-View Stereo"
   },
   "commaai/openpilot": {
-   "stars": 66396,
+   "stars": 66509,
    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
   },
   "cornellius-gp/gpytorch": {
-   "stars": 3953,
+   "stars": 3954,
    "description": "A highly efficient implementation of Gaussian Processes in PyTorch"
   },
   "ctallec/world-models": {
@@ -3059,39 +3077,39 @@
    "description": "Reimplementation of World-Models (Ha and Schmidhuber 2018) in pytorch"
   },
   "cvxpy/cvxpy": {
-   "stars": 6433,
+   "stars": 6439,
    "description": "A Python-embedded modeling language for convex optimization problems."
   },
   "dair-ai/Prompt-Engineering-Guide": {
-   "stars": 80947,
+   "stars": 80976,
    "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents."
   },
   "danijar/dreamerv2": {
-   "stars": 1065,
+   "stars": 1064,
    "description": "Mastering Atari with Discrete World Models"
   },
   "datalab-to/marker": {
-   "stars": 41310,
+   "stars": 41311,
    "description": "Convert PDF to markdown + JSON quickly with high accuracy"
   },
   "decoderesearch/SAELens": {
-   "stars": 1610,
+   "stars": 1611,
    "description": "Training Sparse Autoencoders on Language Models"
   },
   "decoderesearch/circuit-tracer": {
-   "stars": 2984,
+   "stars": 2988,
    "description": ""
   },
   "deepchem/deepchem": {
-   "stars": 7211,
+   "stars": 7214,
    "description": "Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Science and Biology"
   },
   "deepseek-ai/DeepSeek-OCR": {
-   "stars": 24265,
+   "stars": 24266,
    "description": "Contexts Optical Compression"
   },
   "docling-project/docling": {
-   "stars": 72230,
+   "stars": 72292,
    "description": "Get your documents ready for gen AI"
   },
   "dottxt-ai/outlines": {
@@ -3099,27 +3117,27 @@
    "description": "Structured Outputs"
   },
   "duckdb/duckdb": {
-   "stars": 44191,
+   "stars": 44274,
    "description": "DuckDB is a high-performance analytical database system"
   },
   "ekzhu/datasketch": {
-   "stars": 3002,
+   "stars": 3003,
    "description": "MinHash, LSH, LSH Forest, Weighted MinHash, HyperLogLog, HyperLogLog++, LSH Ensemble and HNSW"
   },
   "explosion/spaCy": {
-   "stars": 34156,
+   "stars": 34159,
    "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python"
   },
   "facebookresearch/dinov2": {
-   "stars": 13647,
+   "stars": 13654,
    "description": "PyTorch code and models for the DINOv2 self-supervised learning method."
   },
   "facebookresearch/dinov3": {
-   "stars": 11956,
+   "stars": 11959,
    "description": "Reference PyTorch implementation and models for DINOv3"
   },
   "facebookresearch/faiss": {
-   "stars": 42154,
+   "stars": 42163,
    "description": "A library for efficient similarity search and clustering of dense vectors."
   },
   "facebookresearch/flow_matching": {
@@ -3127,23 +3145,23 @@
    "description": "A PyTorch library for implementing flow matching algorithms, featuring continuous and discrete flow matching implementations. It includes practical examples for both text and image modalities."
   },
   "facebookresearch/jepa": {
-   "stars": 4320,
+   "stars": 4328,
    "description": "PyTorch code and models for V-JEPA self-supervised learning from video."
   },
   "facebookresearch/segment-anything": {
-   "stars": 55273,
+   "stars": 55308,
    "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model."
   },
   "facebookresearch/vjepa2": {
-   "stars": 5039,
+   "stars": 5051,
    "description": "PyTorch code and models for VJEPA2 self-supervised learning from video."
   },
   "fastai/numerical-linear-algebra": {
-   "stars": 11028,
+   "stars": 11029,
    "description": "Free online textbook of Jupyter notebooks for fast.ai Computational Linear Algebra course"
   },
   "flwrlabs/flower": {
-   "stars": 7248,
+   "stars": 7251,
    "description": "Flower: A Friendly Federated AI Framework"
   },
   "ftramer/LM_Memorization": {
@@ -3151,19 +3169,19 @@
    "description": "Training data extraction on GPT-2"
   },
   "ggml-org/llama.cpp": {
-   "stars": 140023,
+   "stars": 140210,
    "description": "LLM inference in C/C++"
   },
   "google-deepmind/weathernext": {
-   "stars": 7787,
+   "stars": 7791,
    "description": ""
   },
   "gpu-mode/lectures": {
-   "stars": 7288,
+   "stars": 7308,
    "description": "Material for gpu-mode lectures"
   },
   "guipsamora/pandas_exercises": {
-   "stars": 13426,
+   "stars": 13428,
    "description": "Practice your pandas skills!"
   },
   "hkproj/mistral-src-commented": {
@@ -3195,15 +3213,15 @@
    "description": "Freeing data processing from scripting madness by providing a set of platform-agnostic customizable pipeline processing blocks."
   },
   "huggingface/deep-rl-class": {
-   "stars": 5122,
+   "stars": 5123,
    "description": "This repo contains the Hugging Face Deep Reinforcement Learning Course."
   },
   "huggingface/diffusers": {
-   "stars": 35149,
+   "stars": 35169,
    "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch."
   },
   "huggingface/diffusion-models-class": {
-   "stars": 4405,
+   "stars": 4404,
    "description": "Materials for the Hugging Face Diffusion Models Course"
   },
   "huggingface/hub-tutorials": {
@@ -3211,27 +3229,27 @@
    "description": ""
   },
   "huggingface/lerobot": {
-   "stars": 29605,
+   "stars": 29635,
    "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning"
   },
   "huggingface/open-r1": {
-   "stars": 26500,
+   "stars": 26502,
    "description": "Fully open reproduction of DeepSeek-R1"
   },
   "huggingface/peft": {
-   "stars": 22039,
+   "stars": 22044,
    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
   },
   "huggingface/pytorch-image-models": {
-   "stars": 37364,
+   "stars": 37366,
    "description": "The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more"
   },
   "huggingface/smolagents": {
-   "stars": 30919,
+   "stars": 30943,
    "description": "🤗 smolagents: a barebones library for agents that think in code."
   },
   "huggingface/trl": {
-   "stars": 20056,
+   "stars": 20062,
    "description": "Train transformer language models with reinforcement learning."
   },
   "interpretml/DiCE": {
@@ -3239,11 +3257,11 @@
    "description": "Generate Diverse Counterfactual Explanations for any machine learning model. "
   },
   "interpretml/interpret": {
-   "stars": 7010,
+   "stars": 7013,
    "description": "Fit interpretable models. Explain blackbox machine learning. "
   },
   "isaac-sim/IsaacLab": {
-   "stars": 8918,
+   "stars": 8933,
    "description": "Unified framework for robot learning with multi-physics/renderer support"
   },
   "jacobgil/pytorch-grad-cam": {
@@ -3251,7 +3269,7 @@
    "description": "Advanced AI Explainability for computer vision.  Support for CNNs, Vision Transformers, Classification, Object detection, Segmentation, Image similarity and more."
   },
   "jakevdp/PythonDataScienceHandbook": {
-   "stars": 50607,
+   "stars": 50613,
    "description": "Python Data Science Handbook: full text in Jupyter Notebooks"
   },
   "jasmcaus/opencv-course": {
@@ -3259,7 +3277,7 @@
    "description": "Learn OpenCV in 4 Hours - Code used in my Python and OpenCV course on freeCodeCamp."
   },
   "jax-ml/jax": {
-   "stars": 36814,
+   "stars": 36819,
    "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more"
   },
   "karpathy/build-nanogpt": {
@@ -3267,7 +3285,7 @@
    "description": "Video+code lecture on building nanoGPT from scratch"
   },
   "karpathy/micrograd": {
-   "stars": 19465,
+   "stars": 19478,
    "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API"
   },
   "karpathy/minbpe": {
@@ -3275,27 +3293,27 @@
    "description": "Minimal, clean code for the Byte Pair Encoding (BPE) algorithm commonly used in LLM tokenization."
   },
   "karpathy/nanoGPT": {
-   "stars": 65759,
+   "stars": 65827,
    "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs."
   },
   "karpathy/nanochat": {
-   "stars": 61441,
+   "stars": 61469,
    "description": "The best ChatGPT that $100 can buy."
   },
   "karpathy/nn-zero-to-hero": {
-   "stars": 26628,
+   "stars": 26651,
    "description": "Neural Networks: Zero to Hero"
   },
   "kernc/backtesting.py": {
-   "stars": 9446,
+   "stars": 9457,
    "description": "🔎 📈 🐍 💰  Backtest trading strategies in Python."
   },
   "kiecodes/genetic-algorithms": {
-   "stars": 183,
+   "stars": 184,
    "description": "This repository belongs to the youtube videos \"What are Genetic Algorithms\" (https://youtu.be/uQj5UNhCPuo) and \"Genetic Algorithm from Scratch in Python\" (https://youtu.be/nhT56blfRpE). If you haven't seen it, please consider watching part one of this series, to get a better understanding of this code."
   },
   "kyutai-labs/moshi": {
-   "stars": 11727,
+   "stars": 11736,
    "description": "Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio codec."
   },
   "lucidrains/byol-pytorch": {
@@ -3303,7 +3321,7 @@
    "description": "Usable Implementation of \"Bootstrap Your Own Latent\" self-supervised learning, from Deepmind, in Pytorch"
   },
   "lucidrains/denoising-diffusion-pytorch": {
-   "stars": 10730,
+   "stars": 10731,
    "description": "Implementation of Denoising Diffusion Probabilistic Model in Pytorch"
   },
   "marcotcr/lime": {
@@ -3311,11 +3329,11 @@
    "description": "Lime: Explaining the predictions of any machine learning classifier"
   },
   "meta-llama/synthetic-data-kit": {
-   "stars": 1665,
+   "stars": 1666,
    "description": "Tool for generating high quality Synthetic datasets"
   },
   "meta-pytorch/captum": {
-   "stars": 5737,
+   "stars": 5736,
    "description": "Model interpretability and understanding for PyTorch"
   },
   "meta-pytorch/opacus": {
@@ -3323,11 +3341,11 @@
    "description": "Training PyTorch models with differential privacy"
   },
   "microsoft/ML-For-Beginners": {
-   "stars": 92933,
+   "stars": 92955,
    "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all"
   },
   "microsoft/PyRIT": {
-   "stars": 5409,
+   "stars": 5420,
    "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI."
   },
   "microsoft/unilm": {
@@ -3339,43 +3357,43 @@
    "description": "[NeurIPS 2020] MCUNet: Tiny Deep Learning on IoT Devices; [NeurIPS 2021] MCUNetV2: Memory-Efficient Patch-based Inference for Tiny Deep Learning; [NeurIPS 2022] MCUNetV3: On-Device Training Under 256KB Memory"
   },
   "mlflow/mlflow": {
-   "stars": 29311,
+   "stars": 29368,
    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
   },
   "mlfoundations/open_clip": {
-   "stars": 14337,
+   "stars": 14340,
    "description": "An open source implementation of CLIP."
   },
   "mml-book/mml-book.github.io": {
-   "stars": 16366,
+   "stars": 16368,
    "description": "Companion webpage to the book \"Mathematics For Machine Learning\""
   },
   "modelcontextprotocol/python-sdk": {
-   "stars": 25210,
+   "stars": 25216,
    "description": "The official Python SDK for Model Context Protocol servers and clients"
   },
   "modelcontextprotocol/servers": {
-   "stars": 93047,
+   "stars": 93082,
    "description": "Model Context Protocol Reference Servers"
   },
   "mrdbourke/pytorch-deep-learning": {
-   "stars": 19589,
+   "stars": 19599,
    "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course."
   },
   "naver/mast3r": {
-   "stars": 3204,
+   "stars": 3203,
    "description": "Grounding Image Matching in 3D with MASt3R"
   },
   "neo4j/neo4j-graphrag-python": {
-   "stars": 1354,
+   "stars": 1357,
    "description": "Neo4j GraphRAG for Python"
   },
   "nerfstudio-project/gsplat": {
-   "stars": 6103,
+   "stars": 6108,
    "description": "CUDA accelerated rasterization of gaussian splatting"
   },
   "nerfstudio-project/nerfstudio": {
-   "stars": 12380,
+   "stars": 12384,
    "description": "A collaboration friendly studio for NeRFs"
   },
   "neurotrader888/mcpt": {
@@ -3383,27 +3401,27 @@
    "description": "Monte carlo permutation tests"
   },
   "ollama/ollama": {
-   "stars": 190898,
+   "stars": 191041,
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   "openai/CLIP": {
-   "stars": 34743,
+   "stars": 34748,
    "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image"
   },
   "openai/openai-agents-python": {
-   "stars": 31429,
+   "stars": 31480,
    "description": "A lightweight, powerful framework for multi-agent workflows"
   },
   "openai/spinningup": {
-   "stars": 12074,
+   "stars": 12076,
    "description": "An educational resource to help anyone learn deep reinforcement learning."
   },
   "openai/whisper": {
-   "stars": 115220,
+   "stars": 115328,
    "description": "Robust Speech Recognition via Large-Scale Weak Supervision"
   },
   "openvla/openvla": {
-   "stars": 7431,
+   "stars": 7436,
    "description": "OpenVLA: An open-source vision-language-action model for robotic manipulation."
   },
   "piskvorky/gensim": {
@@ -3411,11 +3429,11 @@
    "description": "Topic Modelling for Humans"
   },
   "pola-rs/polars": {
-   "stars": 40830,
+   "stars": 40848,
    "description": "Extremely fast Query Engine for DataFrames, written in Rust"
   },
   "promptfoo/promptfoo": {
-   "stars": 28675,
+   "stars": 28722,
    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic."
   },
   "py-why/EconML": {
@@ -3423,7 +3441,7 @@
    "description": "ALICE (Automated Learning and Intelligence for Causation and Economics) is a Microsoft Research project aimed at applying Artificial Intelligence concepts to economic decision making. One of its  goals is to build a toolkit that combines state-of-the-art machine learning techniques with econometrics in order to bring automation to complex causal inference problems. To date, the ALICE Python SDK (econml) implements orthogonal machine learning algorithms such as the double machine learning work of Chernozhukov et al. This toolkit is designed to measure the causal effect of some treatment variable(s) t on an outcome variable y, controlling for a set of features x."
   },
   "py-why/dowhy": {
-   "stars": 8453,
+   "stars": 8456,
    "description": "DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks. "
   },
   "pydicom/pydicom": {
@@ -3431,11 +3449,11 @@
    "description": "Read, modify and write DICOM files with python code"
   },
   "pyg-team/pytorch_geometric": {
-   "stars": 24192,
+   "stars": 24195,
    "description": "Graph Neural Network Library for PyTorch"
   },
   "pymc-devs/pymc": {
-   "stars": 9889,
+   "stars": 9893,
    "description": "Bayesian Modeling and Probabilistic Programming in Python"
   },
   "pyro-ppl/numpyro": {
@@ -3443,11 +3461,11 @@
    "description": "Probabilistic programming with NumPy powered by JAX for autograd and JIT compilation to GPU/TPU/CPU."
   },
   "pytorch/executorch": {
-   "stars": 5248,
+   "stars": 5251,
    "description": "On-device AI across mobile, embedded and edge for PyTorch"
   },
   "rasbt/LLMs-from-scratch": {
-   "stars": 110286,
+   "stars": 110373,
    "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
   },
   "rdkit/rdkit": {
@@ -3459,7 +3477,7 @@
    "description": ""
   },
   "rlabbe/Kalman-and-Bayesian-Filters-in-Python": {
-   "stars": 19557,
+   "stars": 19559,
    "description": "Kalman Filter book using Jupyter Notebook. Focuses on building intuition and experience, not formal proofs.  Includes Kalman filters,extended Kalman filters, unscented Kalman filters, particle filters, and more. All exercises include solutions."
   },
   "rmislam/PythonSIFT": {
@@ -3467,27 +3485,27 @@
    "description": "A clean and concise Python implementation of SIFT (Scale-Invariant Feature Transform)"
   },
   "roboflow/notebooks": {
-   "stars": 9784,
+   "stars": 9783,
    "description": "A collection of tutorials on state-of-the-art computer vision models and techniques. Explore everything from foundational architectures like ResNet to cutting-edge models like RF-DETR, YOLO11, SAM 3, and Qwen3-VL."
   },
   "rougier/numpy-100": {
-   "stars": 14774,
+   "stars": 14781,
    "description": "100 numpy exercises (with solutions)"
   },
   "scikit-image/scikit-image": {
-   "stars": 6661,
+   "stars": 6663,
    "description": "Image processing in Python"
   },
   "sdv-dev/SDV": {
-   "stars": 3620,
+   "stars": 3621,
    "description": "Synthetic data generation for tabular data"
   },
   "shap/shap": {
-   "stars": 25938,
+   "stars": 25939,
    "description": "A game theoretic approach to explain the output of any machine learning model."
   },
   "siboehm/SGEMM_CUDA": {
-   "stars": 1386,
+   "stars": 1387,
    "description": "Fast CUDA matrix multiplication from scratch"
   },
   "sokrypton/ColabFold": {
@@ -3495,15 +3513,15 @@
    "description": "Making Protein folding accessible to all!"
   },
   "stanford-cs336/assignment1-basics": {
-   "stars": 3305,
+   "stars": 3310,
    "description": "Student version of Assignment 1 for Stanford CS336 - Language Modeling From Scratch"
   },
   "stas00/ml-engineering": {
-   "stars": 19893,
+   "stars": 19905,
    "description": "Machine Learning Engineering Open Book"
   },
   "state-spaces/mamba": {
-   "stars": 19059,
+   "stars": 19062,
    "description": "Mamba SSM architecture"
   },
   "stfc/qiskit-machine-learning": {
@@ -3535,23 +3553,23 @@
    "description": "In this project, I explored how to extract knowledge graphs from text using LLMs, such as OpenAI GPT4o. "
   },
   "treeverse/dvc": {
-   "stars": 16059,
+   "stars": 16066,
    "description": "🦉 Data Versioning and ML Experiments"
   },
   "triton-lang/triton": {
-   "stars": 20790,
+   "stars": 20798,
    "description": "Development repository for the Triton language and compiler"
   },
   "unionai-oss/pandera": {
-   "stars": 4570,
+   "stars": 4574,
    "description": "A light-weight, flexible, and expressive statistical data testing library"
   },
   "unslothai/notebooks": {
-   "stars": 5950,
+   "stars": 5954,
    "description": "250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models."
   },
   "unslothai/unsloth": {
-   "stars": 84814,
+   "stars": 84926,
    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
   },
   "uygarkurt/Fine-Tune-VLMs": {
@@ -3559,11 +3577,11 @@
    "description": ""
   },
   "vibrantlabsai/ragas": {
-   "stars": 16653,
+   "stars": 16663,
    "description": "Supercharge Your LLM Application Evaluations 🚀"
   },
   "vllm-project/vllm": {
-   "stars": 99225,
+   "stars": 99338,
    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
   },
   "werner-duvaud/muzero-general": {
@@ -3575,7 +3593,7 @@
    "description": ""
   },
   "yzhao062/pyod": {
-   "stars": 10134,
+   "stars": 10137,
    "description": "A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents."
   },
   "zama-ai/concrete-ml": {

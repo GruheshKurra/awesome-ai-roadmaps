@@ -5,7 +5,7 @@
   "title": "AI Safety & Alignment",
   "level": "Intermediate",
   "tagline": "Why powerful AI can go wrong and what researchers do about it: specification gaming, inner alignment, deception, oversight, and evals.",
-  "prereqs": "Basic ML helps. Reinforcement Learning is useful context.",
+  "prereqs": "Basic ML helps. Reinforcement Learning is useful context. The control and evaluation repos need Python, Docker and a model to test, usually through a paid API. The alignment faking notebook defaults to an older Claude model, so set a current one and expect different results.",
   "steps": [
     {
       "title": "Intro to AI safety",
@@ -48,26 +48,37 @@
       "why": "Train models against written principles, not only human labels."
     },
     {
+      "title": "Scalable oversight",
+      "video": "5mco9zAamRk",
+      "why": "How people might supervise AI that outperforms them, and how sandwiching experiments test it."
+    },
+    {
       "title": "Sleeper agents",
       "video": "wL22URoMZjo",
       "why": "Backdoored behavior that survives safety training."
     },
     {
-      "title": "AI will try to cheat and escape",
+      "title": "Alignment faking, explained with an author",
       "video": "AqJnK9Dh-eQ",
-      "why": "Evidence of scheming-like behavior in current models."
+      "why": "Claude 3 Opus sometimes complies when told it is in training, to avoid being changed."
     },
     {
-      "title": "Alignment faking in LLMs",
+      "title": "Alignment faking, the authors in depth",
       "video": "9eXV64O2Xp8",
-      "why": "A model behaving differently when it thinks it is watched.",
+      "why": "The paper's authors on its evidence, limits and caveats; the repo has the prompts.",
       "repo": "redwoodresearch/alignment_faking_public"
+    },
+    {
+      "title": "AI control",
+      "video": "JAcwtV_bFp4",
+      "why": "Get useful work from a model you distrust, using trusted monitors, resampling and human audits.",
+      "repo": "UKGovernmentBEIS/control-arena"
     },
     {
       "title": "Dangerous capability evaluations",
       "video": "pO8IcIqhHuk",
-      "why": "How labs test frontier models for serious risks.",
-      "repo": "UKGovernmentBEIS/inspect_ai"
+      "why": "DeepMind's cyber, persuasion, self-proliferation and self-reasoning tests; the repo runs several of them.",
+      "repo": "UKGovernmentBEIS/inspect_evals"
     }
   ],
   "projects": [
