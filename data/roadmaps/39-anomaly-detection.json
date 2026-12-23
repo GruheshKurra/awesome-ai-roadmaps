@@ -16,7 +16,8 @@
     {
       "title": "Outliers by z-score",
       "video": "KFuEAGR3HS4",
-      "why": "Flag points far from the mean, which works best on roughly normal data."
+      "why": "Flag points 3+ standard deviations out, assuming roughly normal data; notebook in ML/FeatureEngineering/2_outliers_z_score.",
+      "repo": "codebasics/py"
     },
     {
       "title": "Multivariate outliers with Mahalanobis distance",
@@ -47,7 +48,7 @@
     {
       "title": "LSTM autoencoder for time-series anomalies",
       "video": "6S2v7G-OupA",
-      "why": "Train on normal sequences, then flag windows with high reconstruction error."
+      "why": "Reconstruct normal windows and flag high error; the video fits trainY, so fit trainX instead."
     },
     {
       "title": "Fraud detection with imbalanced data",
