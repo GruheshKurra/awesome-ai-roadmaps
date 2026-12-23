@@ -7,6 +7,8 @@
   "topic": "Applied AI",
   "tagline": "Find the rare and the unusual: statistical outliers, distance and density methods, isolation forests, one-class SVMs, autoencoders, fraud with imbalanced data, and explaining why a point was flagged.",
   "prereqs": "Machine Learning. Deep Learning for the autoencoder step; Time Series & Forecasting helps there too.",
+  "description": "Learn anomaly detection from free videos: z-scores, Mahalanobis distance, LOF, isolation forest, one-class SVM, autoencoders and fraud.",
+  "intro": "Learn to find the rare points in a dataset that do not fit the rest. It is for people who have finished Machine Learning; the autoencoder step also needs Deep Learning. You start with simple statistics: z-scores and Mahalanobis distance. Then come density and distance methods (DBSCAN noise points and local outlier factor), isolation forests and one-class SVMs, which all assume anomalies are rare. Next you build an LSTM autoencoder that flags unusual time-series windows, handle credit card fraud where under 1% of rows are positive, and use SHAP to explain why a point was flagged. It ends with a Microsoft Research talk on the field. It takes about 4 hours 40 minutes of video.",
   "steps": [
     {
       "title": "What anomaly detection is",

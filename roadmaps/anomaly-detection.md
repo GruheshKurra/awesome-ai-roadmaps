@@ -21,6 +21,10 @@ Level: **Intermediate** · 11 steps · 4h 41m of video · Prerequisites: [Machin
 | 10 | <a href="https://www.youtube.com/watch?v=ucgR0E_LXCk"><img src="https://i.ytimg.com/vi/ucgR0E_LXCk/mqdefault.jpg" width="200" alt="Explain anomalies with SHAP"></a> | **Explain anomalies with SHAP**<br>[Explaining Anomalies with Isolation Forest and SHAP \| Python Tutorial](https://www.youtube.com/watch?v=ucgR0E_LXCk)<br><sub>A Data Odyssey · 26 min</sub><br>See which features pushed an isolation forest to flag a point. | [shap/shap](https://github.com/shap/shap)<br><sub>★ 25.9k</sub> |
 | 11 | <a href="https://www.youtube.com/watch?v=12Xq9OLdQwQ"><img src="https://i.ytimg.com/vi/12Xq9OLdQwQ/mqdefault.jpg" width="200" alt="Where the field stands"></a> | **Where the field stands**<br>[Anomaly Detection: Algorithms, Explanations, Applications](https://www.youtube.com/watch?v=12Xq9OLdQwQ)<br><sub>Microsoft Research · 1h 27m</sub><br>A Microsoft Research talk on algorithms, benchmarks, and explaining anomalies. |  |
 
+## About this roadmap
+
+Learn to find the rare points in a dataset that do not fit the rest. It is for people who have finished Machine Learning; the autoencoder step also needs Deep Learning. You start with simple statistics: z-scores and Mahalanobis distance. Then come density and distance methods (DBSCAN noise points and local outlier factor), isolation forests and one-class SVMs, which all assume anomalies are rare. Next you build an LSTM autoencoder that flags unusual time-series windows, handle credit card fraud where under 1% of rows are positive, and use SHAP to explain why a point was flagged. It ends with a Microsoft Research talk on the field. It takes about 4 hours 40 minutes of video.
+
 ## Build it
 
 - Compare z-score, LOF, and isolation forest on a public credit card fraud dataset using PR-AUC.
