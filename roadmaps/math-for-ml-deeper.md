@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 14 steps · 3h 06m of video · Prerequisites: [Python & Math for AI](foundations.md) (vectors, matrices, derivatives, Bayes' theorem, the normal distribution).
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/math-for-ml-deeper/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/math-for-ml-deeper/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=math-for-ml-deeper) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Gradient descent](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/gradient-descent/) · [Diffusion, in two dimensions](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/diffusion/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#ev-pvalue)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

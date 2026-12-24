@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 13 steps · 4h 13m of video · Prerequisites: [Machine Learning](machine-learning.md). Comfort with regression and basic probability from [Python & Math for AI](foundations.md).
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/causal-inference-and-causal-ml/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/causal-inference-and-causal-ml/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=causal-inference-and-causal-ml) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#ev-ab)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

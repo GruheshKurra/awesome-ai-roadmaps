@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 12 steps · 9h 21m of video · Prerequisites: [Deep Learning](deep-learning.md). Step 9's repo needs the 4 GB Stable Diffusion v1.5 checkpoint and runs on the CPU unless you switch on CUDA or MPS. Step 10's standalone notebook trains on 2D points on a CPU. ComfyUI (step 12) needs a GPU: NVIDIA, AMD, Intel Arc or Apple Silicon.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/generative-ai/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/generative-ai/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=generative-ai) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Diffusion, in two dimensions](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/diffusion/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#vis-diffusion)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |
@@ -20,7 +22,7 @@ Level: **Intermediate** · 12 steps · 9h 21m of video · Prerequisites: [Deep L
 | 9 | <a href="https://www.youtube.com/watch?v=ZBKpAp_6TGI"><img src="https://i.ytimg.com/vi/ZBKpAp_6TGI/mqdefault.jpg" width="200" alt="Code Stable Diffusion from scratch"></a> | **Code Stable Diffusion from scratch**<br>[Coding Stable Diffusion from scratch in PyTorch](https://www.youtube.com/watch?v=ZBKpAp_6TGI)<br><sub>Umar Jamil · 5h 04m</sub><br>Build every Stable Diffusion v1.5 part in PyTorch, then load the official weights. | [hkproj/pytorch-stable-diffusion](https://github.com/hkproj/pytorch-stable-diffusion)<br><sub>★ 1.1k</sub> |
 | 10 | <a href="https://www.youtube.com/watch?v=firXjwZ_6KI"><img src="https://i.ytimg.com/vi/firXjwZ_6KI/mqdefault.jpg" width="200" alt="Flow matching vs. diffusion"></a> | **Flow matching vs. diffusion**<br>[Flow-Matching vs Diffusion Models explained side by side](https://www.youtube.com/watch?v=firXjwZ_6KI)<br><sub>AI Coffee Break with Letitia · 16 min</sub><br>Training and sampling for diffusion and flow matching, compared side by side. | [facebookresearch/flow_matching](https://github.com/facebookresearch/flow_matching)<br><sub>★ 4.9k</sub> |
 | 11 | <a href="https://www.youtube.com/watch?v=Y5zHHoLrvAE"><img src="https://i.ytimg.com/vi/Y5zHHoLrvAE/mqdefault.jpg" width="200" alt="How video generation works"></a> | **How video generation works**<br>[How do AI video generation models work?](https://www.youtube.com/watch?v=Y5zHHoLrvAE)<br><sub>Google for Developers · 12 min</sub><br>Video diffusion: text guidance, avoiding flicker between frames, and latent compression. |  |
-| 12 | <a href="https://www.youtube.com/watch?v=23VkGD-4uwk"><img src="https://i.ytimg.com/vi/23VkGD-4uwk/mqdefault.jpg" width="200" alt="ComfyUI"></a> | **ComfyUI**<br>[How to use ComfyUI for beginners.](https://www.youtube.com/watch?v=23VkGD-4uwk)<br><sub>Sebastian Kamph · 39 min</sub><br>Build image-generation workflows visually. | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)<br><sub>★ 152.6k</sub> |
+| 12 | <a href="https://www.youtube.com/watch?v=23VkGD-4uwk"><img src="https://i.ytimg.com/vi/23VkGD-4uwk/mqdefault.jpg" width="200" alt="ComfyUI"></a> | **ComfyUI**<br>[How to use ComfyUI for beginners.](https://www.youtube.com/watch?v=23VkGD-4uwk)<br><sub>Sebastian Kamph · 39 min</sub><br>Build image-generation workflows visually. | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)<br><sub>★ 152.7k</sub> |
 
 ## About this roadmap
 

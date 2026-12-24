@@ -5,7 +5,9 @@
 
 Level: **Advanced** · 12 steps · 5h 36m of video · Prerequisites: [LLMs from Scratch](llms-from-scratch.md). Hardware: the circuit-tracer tutorial for step 12 uses Gemma-2 (2B) and runs on a free Colab GPU (15 GB), after you log in to Hugging Face and accept the Gemma license; to skip that setup, use its Neuronpedia web version.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/interpretability/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/interpretability/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=interpretability) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Attention, by hand](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/attention/)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

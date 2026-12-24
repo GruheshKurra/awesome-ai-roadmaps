@@ -5,7 +5,7 @@
 
 Level: **Advanced** · 14 steps · 5h 51m of video · Prerequisites: [Machine Learning](machine-learning.md) and [Python & Math for AI](foundations.md) (vectors, matrices, complex numbers help). No physics background needed.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/quantum-machine-learning/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/quantum-machine-learning/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=quantum-machine-learning) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

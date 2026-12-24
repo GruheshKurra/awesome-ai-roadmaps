@@ -5,7 +5,7 @@
 
 Level: **Advanced** · 12 steps · 3h 26m of video · Prerequisites: [Deep Learning](deep-learning.md) (PyTorch training loops). Basic probability from [Python & Math for AI](foundations.md) helps for the differential privacy steps. Hardware: running the FlowerTune benchmark code in step 12 with its default 4-bit Mistral-7B model needs roughly 17 to 26 GB of GPU memory per active client, depending on the challenge; without that, watch the talk and read the code.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/federated-learning-and-privacy-preserving-ml/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/federated-learning-and-privacy-preserving-ml/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=federated-learning-and-privacy-preserving-ml) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

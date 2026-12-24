@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 15 steps · 4h 18m of video · Prerequisites: [Machine Learning](machine-learning.md). [Deep Learning](deep-learning.md) for the seq2seq and attention steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/classic-nlp-before-llms/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/classic-nlp-before-llms/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=classic-nlp-before-llms) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Build a tokenizer](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/tokenizer/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#llm-bert-gpt)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

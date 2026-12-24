@@ -5,7 +5,7 @@
 
 Level: **Intermediate** · 12 steps · 4h 58m of video · Prerequisites: [Machine Learning](machine-learning.md). [Deep Learning](deep-learning.md) helps for the GAN and VAE step; [Fine-Tuning & Reasoning Models](fine-tuning.md) helps for the LLM steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/synthetic-data-and-data-centric-ai/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/synthetic-data-and-data-centric-ai/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=synthetic-data-and-data-centric-ai) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

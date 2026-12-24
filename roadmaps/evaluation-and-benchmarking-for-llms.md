@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 12 steps · 5h 00m of video · Prerequisites: [AI Engineering](ai-engineering.md). [LLMs from Scratch](llms-from-scratch.md) helps for the perplexity step.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/evaluation-and-benchmarking-for-llms/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/evaluation-and-benchmarking-for-llms/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=evaluation-and-benchmarking-for-llms) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#app-rag-debug)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

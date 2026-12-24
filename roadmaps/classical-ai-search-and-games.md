@@ -5,7 +5,7 @@
 
 Level: **Beginner** · 13 steps · 5h 32m of video · Prerequisites: [Python & Math for AI](foundations.md) (the Python part), plus comfort with lists, dictionaries and recursive functions. No machine learning needed.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/classical-ai-search-and-games/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/classical-ai-search-and-games/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=classical-ai-search-and-games) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

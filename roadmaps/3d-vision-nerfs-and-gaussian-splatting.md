@@ -5,7 +5,7 @@
 
 Level: **Advanced** · 15 steps · 6h 08m of video · Prerequisites: [Computer Vision](computer-vision.md). [Python & Math for AI](foundations.md) (linear algebra). [Deep Learning](deep-learning.md) for the NeRF and splatting code. Training steps want an NVIDIA GPU or a cloud GPU.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/3d-vision-nerfs-and-gaussian-splatting/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/3d-vision-nerfs-and-gaussian-splatting/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=3d-vision-nerfs-and-gaussian-splatting) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

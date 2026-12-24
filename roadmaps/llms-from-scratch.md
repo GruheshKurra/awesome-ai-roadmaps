@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 15 steps · 22h 04m of video · Prerequisites: [Deep Learning](deep-learning.md). Step 9's full GPT-2 run needs rented GPUs (about an hour on 8 A100s); smaller settings run on one GPU. Step 12's inference script needs Llama 2 weights, which require accepting Meta's licence, and about 14 GB of GPU memory for the 7B model (roughly 28 GB of RAM on CPU).
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/llms-from-scratch/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/llms-from-scratch/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=llms-from-scratch) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Build a tokenizer](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/tokenizer/) · [Attention, by hand](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/attention/) · [Temperature, top-k and top-p](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/sampling/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#llm-qkv)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

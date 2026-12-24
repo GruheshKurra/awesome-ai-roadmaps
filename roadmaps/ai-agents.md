@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 14 steps · 4h 20m of video · Prerequisites: [AI Engineering](ai-engineering.md). Steps 5 and 13 call open models through Hugging Face Inference Providers: you need a Hugging Face token, and free accounts get only small monthly credits.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/ai-agents/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/ai-agents/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=ai-agents) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#app-agent)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |
@@ -21,7 +23,7 @@ Level: **Intermediate** · 14 steps · 4h 20m of video · Prerequisites: [AI Eng
 | 10 | <a href="https://www.youtube.com/watch?v=BwXremQ-i6I"><img src="https://i.ytimg.com/vi/BwXremQ-i6I/mqdefault.jpg" width="200" alt="Context engineering for agents"></a> | **Context engineering for agents**<br>[Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://www.youtube.com/watch?v=BwXremQ-i6I)<br><sub>IBM Technology · 10 min</sub><br>Four ways agents fail because of what's in their context. |  |
 | 11 | <a href="https://www.youtube.com/watch?v=CEvIs9y1uog"><img src="https://i.ytimg.com/vi/CEvIs9y1uog/mqdefault.jpg" width="200" alt="Skills instead of agents"></a> | **Skills instead of agents**<br>[Don't Build Agents, Build Skills Instead – Barry Zhang & Mahesh Murag, Anthropic](https://www.youtube.com/watch?v=CEvIs9y1uog)<br><sub>AI Engineer · 16 min</sub><br>Package expertise as files an agent loads only when needed. |  |
 | 12 | <a href="https://www.youtube.com/watch?v=Mi5wOpAgixw"><img src="https://i.ytimg.com/vi/Mi5wOpAgixw/mqdefault.jpg" width="200" alt="Multi-agent systems"></a> | **Multi-agent systems**<br>[Multi-agent Systems Explained in 17 Minutes](https://www.youtube.com/watch?v=Mi5wOpAgixw)<br><sub>Shaw Talebi · 18 min</sub><br>When splitting work across agents helps, and when it hurts. | [openai/openai-agents-python](https://github.com/openai/openai-agents-python)<br><sub>★ 31.5k</sub> |
-| 13 | <a href="https://www.youtube.com/watch?v=dSGS6-iGhyo"><img src="https://i.ytimg.com/vi/dSGS6-iGhyo/mqdefault.jpg" width="200" alt="Build agents with smolagents"></a> | **Build agents with smolagents**<br>[Building Agents with Smolagents](https://www.youtube.com/watch?v=dSGS6-iGhyo)<br><sub>Hugging Face · 19 min</sub><br>Hugging Face's small agent library: open models, custom tools, Hub sharing, a Gradio UI. | [huggingface/smolagents](https://github.com/huggingface/smolagents)<br><sub>★ 30.9k</sub> |
+| 13 | <a href="https://www.youtube.com/watch?v=dSGS6-iGhyo"><img src="https://i.ytimg.com/vi/dSGS6-iGhyo/mqdefault.jpg" width="200" alt="Build agents with smolagents"></a> | **Build agents with smolagents**<br>[Building Agents with Smolagents](https://www.youtube.com/watch?v=dSGS6-iGhyo)<br><sub>Hugging Face · 19 min</sub><br>Hugging Face's small agent library: open models, custom tools, Hub sharing, a Gradio UI. | [huggingface/smolagents](https://github.com/huggingface/smolagents)<br><sub>★ 31k</sub> |
 | 14 | <a href="https://www.youtube.com/watch?v=vuBvf7ZRKTA"><img src="https://i.ytimg.com/vi/vuBvf7ZRKTA/mqdefault.jpg" width="200" alt="Evaluate agents"></a> | **Evaluate agents**<br>[How to evaluate agents in practice](https://www.youtube.com/watch?v=vuBvf7ZRKTA)<br><sub>Google Cloud Tech · 11 min</sub><br>Measure trajectories and outcomes, not vibes. | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)<br><sub>★ 10.8k</sub> |
 
 ## About this roadmap

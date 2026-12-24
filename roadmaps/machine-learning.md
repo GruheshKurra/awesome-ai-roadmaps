@@ -5,7 +5,9 @@
 
 Level: **Beginner** · 14 steps · 5h 10m of video · Prerequisites: [Python & Math for AI](foundations.md).
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/machine-learning/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/machine-learning/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=machine-learning) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Train a neural network](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/neural-network/) · [Gradient descent](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/gradient-descent/) · [K-means clustering](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/k-means/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#ml-bias-variance)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

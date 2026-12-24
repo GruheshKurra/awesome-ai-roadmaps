@@ -5,7 +5,9 @@
 
 Level: **Advanced** · 11 steps · 3h 26m of video · Prerequisites: [Deep Learning](deep-learning.md). Linear algebra helps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/graph-neural-networks/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/graph-neural-networks/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=graph-neural-networks) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#gnn-smooth)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

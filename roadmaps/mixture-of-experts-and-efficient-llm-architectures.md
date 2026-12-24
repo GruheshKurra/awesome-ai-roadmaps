@@ -5,7 +5,9 @@
 
 Level: **Advanced** · 13 steps · 6h 59m of video · Prerequisites: [LLMs from Scratch](llms-from-scratch.md). [Run, Serve & Scale AI](deploy-and-scale.md) helps for the parallelism step. The step 2 repo needs only PyTorch and falls back to the CPU.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/mixture-of-experts-and-efficient-llm-architectures/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/mixture-of-experts-and-efficient-llm-architectures/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=mixture-of-experts-and-efficient-llm-architectures) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#llm-moe)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

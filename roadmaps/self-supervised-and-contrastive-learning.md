@@ -5,7 +5,7 @@
 
 Level: **Advanced** · 12 steps · 4h 52m of video · Prerequisites: [Deep Learning](deep-learning.md) and [Computer Vision](computer-vision.md), including vision transformers. [Multimodal & Vision-Language Models](multimodal-and-vision-language-models.md) covers CLIP, the image-text side of contrastive learning.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/self-supervised-and-contrastive-learning/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/self-supervised-and-contrastive-learning/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=self-supervised-and-contrastive-learning) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

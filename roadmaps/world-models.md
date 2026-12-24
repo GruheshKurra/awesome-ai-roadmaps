@@ -5,7 +5,7 @@
 
 Level: **Advanced** · 10 steps · 6h 07m of video · Prerequisites: [Reinforcement Learning](reinforcement-learning.md) and [Generative AI: Images & Video](generative-ai.md). [Self-Supervised & Contrastive Learning](self-supervised-and-contrastive-learning.md) helps for the JEPA steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/world-models/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/world-models/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=world-models) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 14 steps · 4h 43m of video · Prerequisites: [Machine Learning](machine-learning.md). [Deep Learning](deep-learning.md) for the Grad-CAM and integrated gradients steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/explainable-ml-shap-lime-and-model-debugging/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/explainable-ml-shap-lime-and-model-debugging/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=explainable-ml-shap-lime-and-model-debugging) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#ml-calibration)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

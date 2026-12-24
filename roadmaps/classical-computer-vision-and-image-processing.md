@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 14 steps · 5h 59m of video · Prerequisites: [Python & Math for AI](foundations.md) (NumPy, plus eigenvalues for corners and matrices for homographies). No deep learning needed.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/classical-computer-vision-and-image-processing/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/classical-computer-vision-and-image-processing/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=classical-computer-vision-and-image-processing) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Convolution filters](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/convolution/)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 12 steps · 3h 14m of video · Prerequisites: [Machine Learning](machine-learning.md). [Deep Learning](deep-learning.md) helps for the later steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/recommender-systems/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/recommender-systems/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=recommender-systems) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#rec-cold)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

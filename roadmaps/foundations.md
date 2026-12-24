@@ -5,7 +5,7 @@
 
 Level: **Beginner** · 14 steps · 7h 04m of video · Prerequisites: None. Start here if you have never coded.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/foundations/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/foundations/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=foundations) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

@@ -5,7 +5,7 @@
 
 Level: **Intermediate** · 10 steps · 4h 07m of video · Prerequisites: [Deep Learning](deep-learning.md). [LLMs from Scratch](llms-from-scratch.md) helps for the later steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/speech-and-audio-ai/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/speech-and-audio-ai/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=speech-and-audio-ai) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

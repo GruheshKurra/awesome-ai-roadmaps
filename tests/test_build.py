@@ -1,11 +1,50 @@
+import re
 import sys
 import unittest
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build import intro_errors, load, load_extras, prose_errors  # noqa: E402
-from core import TOPICS, extras_errors, prerequisites, project_id  # noqa: E402
-from pages import layout_map  # noqa: E402
+from build import intro_errors, load, load_extras, prose_errors, readme, roadmap_md  # noqa: E402
+from core import PATHS, TOPICS, duration, extras_errors, prerequisites, project_id  # noqa: E402
+from pages import layout_map, plan_html  # noqa: E402
+
+
+class GitHubNavigationTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.routes, cls.meta, cls.upcoming = load()
+        cls.questions, cls.demos = load_extras(cls.routes)
+        cls.options = re.findall(r'<option value="([^"]+)">', plan_html(cls.routes))
+
+    def goal(self, row):
+        links = re.findall(r'\]\(([^)]+/plan/\?goal=[^)]+)\)', row)
+        self.assertEqual(len(links), 1)
+        goal, = parse_qs(urlsplit(links[0]).query)["goal"]
+        self.assertIn(goal, self.options)
+        return goal
+
+    def test_readme_paths_match_planner_and_durations(self):
+        doc = readme(self.routes, self.meta, self.upcoming, self.questions, self.demos)
+        rows = [row for row in doc.splitlines() if "[Weekly plan]" in row]
+        self.assertEqual(len(rows), len(PATHS))
+        durations = {r["slug"]: r["seconds"] for r in self.routes}
+        for row, (name, slugs) in zip(rows, PATHS):
+            with self.subTest(path=name):
+                self.assertEqual(self.goal(row), "path:" + "-".join(name.lower().split()))
+                self.assertEqual(re.findall(r'\]\(roadmaps/([\w-]+)\.md\)', row), slugs)
+                self.assertIn(duration(sum(durations[s] for s in slugs)), row)
+
+    def test_roadmap_practice_links_match_the_topic(self):
+        for r in self.routes:
+            with self.subTest(topic=r["slug"]):
+                doc = roadmap_md(r, self.routes, self.meta, self.questions, self.demos)
+                self.assertEqual(self.goal(doc), r["slug"])
+                self.assertIn("## Build it", doc)
+                demos = [d["slug"] for d in self.demos if r["slug"] in d["roadmaps"]]
+                self.assertEqual(re.findall(r"/playground/([\w-]+)/", doc), demos)
+                ids = [q["id"] for q in self.questions if q["roadmap"] == r["slug"]]
+                self.assertEqual(re.findall(r"/interview/#([^\)]+)", doc), ids[:1])
 
 GOOD = "Learn classical computer vision with OpenCV, from filters and edges to SIFT and panoramas."
 

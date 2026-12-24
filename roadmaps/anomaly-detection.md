@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 11 steps · 4h 41m of video · Prerequisites: [Machine Learning](machine-learning.md). [Deep Learning](deep-learning.md) for the autoencoder step; [Time Series & Forecasting](time-series-and-forecasting.md) helps there too.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/anomaly-detection/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/anomaly-detection/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=anomaly-detection) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[K-means clustering](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/k-means/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#ml-imbalance)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

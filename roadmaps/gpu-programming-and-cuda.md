@@ -5,7 +5,9 @@
 
 Level: **Advanced** · 11 steps · 11h 37m of video · Prerequisites: [Deep Learning](deep-learning.md) (PyTorch and attention basics). C or C++ basics help. Needs an NVIDIA GPU or a free Colab GPU.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/gpu-programming-and-cuda/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/gpu-programming-and-cuda/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=gpu-programming-and-cuda) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#sys-parallel)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

@@ -5,7 +5,7 @@
 
 Level: **Intermediate** · 12 steps · 5h 11m of video · Prerequisites: [Deep Learning](deep-learning.md) (transformers help). [Graph Neural Networks](graph-neural-networks.md) helps for the molecule steps. No biology background needed; step 1 covers it.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/ai-for-science/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/ai-for-science/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=ai-for-science) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

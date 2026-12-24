@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 11 steps · 3h 48m of video · Prerequisites: [Machine Learning](machine-learning.md). [Deep Learning](deep-learning.md) helps for the later steps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/time-series-and-forecasting/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/time-series-and-forecasting/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=time-series-and-forecasting) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#ml-cv)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

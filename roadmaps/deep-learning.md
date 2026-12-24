@@ -5,7 +5,9 @@
 
 Level: **Intermediate** · 14 steps · 11h 01m of video · Prerequisites: [Python & Math for AI](foundations.md). [Machine Learning](machine-learning.md) helps.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/deep-learning/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/deep-learning/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=deep-learning) · [Project ideas](#build-it) · [All roadmaps](../README.md)
+
+[Train a neural network](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/neural-network/) · [Interview practice](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/#dl-backprop)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |

@@ -5,7 +5,7 @@
 
 Level: **Intermediate** · 12 steps · 6h 44m of video · Prerequisites: [Deep Learning](deep-learning.md). [Computer Vision](computer-vision.md) helps for the segmentation steps. No medical background needed.
 
-[Track your progress on the website](https://gruheshkurra.github.io/awesome-ai-roadmaps/medical-ai-and-imaging/) · [All roadmaps](../README.md)
+[Track progress](https://gruheshkurra.github.io/awesome-ai-roadmaps/medical-ai-and-imaging/) · [Plan your week](https://gruheshkurra.github.io/awesome-ai-roadmaps/plan/?goal=medical-ai-and-imaging) · [Project ideas](#build-it) · [All roadmaps](../README.md)
 
 | # | Watch | Step | Code along |
 | ---: | --- | --- | --- |
