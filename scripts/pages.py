@@ -3,6 +3,7 @@
 import hashlib
 import json
 from html import escape
+from urllib.parse import urlencode
 
 from core import (
     INDEXNOW_KEY, LEVELS, PATHS, REPO_URL, ROOT, SITE_URL, SITE_VERIFICATION, TAGLINE, TOPICS,
@@ -175,6 +176,10 @@ def path_slug(name):
     return "-".join(name.lower().split())
 
 
+def plan_href(goal):
+    return f"plan/?{urlencode({'goal': goal})}"
+
+
 def home_html(roadmaps, meta, upcoming, questions, demos):
     by_slug = {r["slug"]: r for r in roadmaps}
     videos = sum(len(r["steps"]) for r in roadmaps)
@@ -200,7 +205,15 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
         links = [f'<a href="{s}/">{escape(by_slug[s]["title"])}</a>' for s in slugs]
         # Keep each arrow on the same line as the roadmap it points to, so wrapping never strands it.
         chain = links[0] + "".join(f'<span class="hop"><span class="arrow" aria-hidden="true">→</span>{link}</span>' for link in links[1:])
-        paths.append(f'<div class="path"><h3>{escape(name)}</h3><div class="chain">{chain}</div></div>')
+        watch = duration(sum(by_slug[s]["seconds"] for s in slugs))
+        href = plan_href("path:" + path_slug(name))
+        paths.append(f"""<div class="path">
+  <h3>{escape(name)}</h3>
+  <div class="chain">{chain}</div>
+  <div class="path-plan"><span class="muted">{watch} of video</span>
+    <a href="{href}">Plan my week<span class="visually-hidden"> for {escape(name)}</span></a>
+  </div>
+</div>""")
     repo_cards = []
     for key in repos[:12]:
         m = meta["repos"][key]
@@ -236,7 +249,7 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
 <section class="hero">
   <div class="hero-copy">
     <h1>Learn AI from free YouTube videos, in a sensible order.</h1>
-    <p class="lead">Every step is one video and, where it helps, one GitHub repo to code along with. No books, no paywalls, no playlists to sort through. Tick steps off as you go; your progress stays in your browser.</p>
+    <p class="lead"><a href="#paths">Pick a path</a> and set your weekly hours. Each step has one video and, where it helps, a GitHub repo to code along with. Tick off steps to save your progress in this browser.</p>
     <a class="resume" id="resume" href="#roadmaps" hidden>
       <span class="resume-kicker">Continue learning</span>
       <strong class="resume-title"></strong>
@@ -265,7 +278,7 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
   </div>
   <p class="empty muted" id="empty" hidden>No roadmap matches that yet. Try another word.</p>
 </section>
-<section class="section">
+<section id="paths" class="section">
   <h2>Pick a path</h2>
   <div class="paths">{''.join(paths)}</div>
 </section>

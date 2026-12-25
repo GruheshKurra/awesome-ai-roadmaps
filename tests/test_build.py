@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import intro_errors, load, load_extras, prose_errors, readme, roadmap_md  # noqa: E402
 from core import PATHS, TOPICS, duration, extras_errors, prerequisites, project_id  # noqa: E402
-from pages import layout_map, plan_html  # noqa: E402
+from pages import home_html, layout_map, plan_html  # noqa: E402
 
 
 class GitHubNavigationTest(unittest.TestCase):
@@ -34,6 +34,21 @@ class GitHubNavigationTest(unittest.TestCase):
                 self.assertEqual(self.goal(row), "path:" + "-".join(name.lower().split()))
                 self.assertEqual(re.findall(r'\]\(roadmaps/([\w-]+)\.md\)', row), slugs)
                 self.assertIn(duration(sum(durations[s] for s in slugs)), row)
+
+    def test_home_paths_open_the_same_plans_as_the_readme(self):
+        args = self.routes, self.meta, self.upcoming, self.questions, self.demos
+        home = home_html(*args)
+        self.assertIn('href="#paths"', home.split('id="roadmaps"')[0])
+        self.assertEqual(home.count('id="paths"'), 1)
+        cards = home.split('id="paths"')[1].split('</section>')[0].split('class="path"')[1:]
+        self.assertEqual(len(cards), len(PATHS))
+        rows = [line for line in readme(*args).splitlines() if "[Weekly plan]" in line]
+        for card, row, (name, slugs) in zip(cards, rows, PATHS):
+            with self.subTest(path=name):
+                href, = re.findall(r'href="(plan/\?goal=[^"]+)"', card)
+                self.assertEqual(parse_qs(urlsplit(href).query), {"goal": [self.goal(row)]})
+                self.assertEqual(re.findall(r'href="([\w-]+)/"', card), slugs)
+                self.assertIn(row.split("|")[-2].strip() + " of video", card)
 
     def test_roadmap_practice_links_match_the_topic(self):
         for r in self.routes:
