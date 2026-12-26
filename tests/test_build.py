@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import intro_errors, load, load_extras, prose_errors, readme, roadmap_md  # noqa: E402
 from core import PATHS, TOPICS, duration, extras_errors, prerequisites, project_id  # noqa: E402
-from pages import home_html, layout_map, plan_html  # noqa: E402
+from pages import home_html, layout_map, plan_html, projects_html, roadmap_html  # noqa: E402
 
 
 class GitHubNavigationTest(unittest.TestCase):
@@ -49,6 +49,19 @@ class GitHubNavigationTest(unittest.TestCase):
                 self.assertEqual(parse_qs(urlsplit(href).query), {"goal": [self.goal(row)]})
                 self.assertEqual(re.findall(r'href="([\w-]+)/"', card), slugs)
                 self.assertIn(row.split("|")[-2].strip() + " of video", card)
+
+    def test_roadmaps_link_to_their_trackable_projects(self):
+        catalogue = projects_html(self.routes)
+        for r in self.routes:
+            with self.subTest(topic=r["slug"]):
+                page = roadmap_html(r, self.routes, self.meta, self.questions, self.demos)
+                self.assertIn('href="#build-it"', page.split('<ol class="steps">')[0])
+                self.assertEqual(page.count('id="build-it"'), 1)
+                targets = re.findall(r'href="\.\./projects/#([^"]+)"', page)
+                self.assertEqual(targets, [project_id(r["slug"], p) for p in r["projects"]])
+                for target in targets:
+                    self.assertEqual(catalogue.count(f' id="{target}"'), 1)
+                    self.assertRegex(catalogue, f'<article [^>]*id="{target}"[^>]*data-id="{target}"')
 
     def test_roadmap_practice_links_match_the_topic(self):
         for r in self.routes:

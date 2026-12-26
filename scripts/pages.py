@@ -331,7 +331,9 @@ def roadmap_html(r, roadmaps, meta, questions, demos):
     {repo}
   </div>
 </li>""")
-    projects = "".join(f"<li>{escape(p)}</li>" for p in r["projects"])
+    projects = "".join(
+        f'<li><a href="../projects/#{project_id(r["slug"], p)}">{escape(p)}</a></li>'
+        for p in r["projects"])
     nav = '<p class="next-wrap"><a href="../#roadmaps">Browse all roadmaps →</a></p>'
     nxt = next_roadmaps(r, roadmaps)
     if nxt:
@@ -358,7 +360,10 @@ def roadmap_html(r, roadmaps, meta, questions, demos):
     ]
     body = f"""<main class="roadmap" data-slug="{r['slug']}" data-total="{len(r['steps'])}">
 <section class="rm-hero">
-  <a class="back muted" href="../">← All roadmaps</a>
+  <div class="rm-links">
+    <a class="back muted" href="../">← All roadmaps</a>
+    <a href="#build-it">{len(r['projects'])} project ideas</a>
+  </div>
   <div class="pills"><span class="pill level-{r['level'].lower()}">{r['level']}</span><span class="muted">Roadmap {r['order']:02d} · {len(r['steps'])} steps · {duration(r['seconds'])} of video</span></div>
   <h1>{escape(r['title'])}</h1>
   <p class="lead">{escape(r['tagline'])}</p>
@@ -373,9 +378,9 @@ def roadmap_html(r, roadmaps, meta, questions, demos):
 {''.join(steps)}
 </ol>
 {f'<section class="about"><h2>About this roadmap</h2><p>{escape(" ".join(r["intro"].split()))}</p></section>' if r.get("intro") else ""}
-<section class="build">
+<section class="build" id="build-it">
   <h2>Build it</h2>
-  <p class="muted">Watching isn't learning. Pick one and put it on GitHub.</p>
+  <p class="muted">Choose an idea to find it on the project list. Tick “Built” there when you finish.</p>
   <ul>{projects}</ul>
 </section>
 {nav}
@@ -462,9 +467,14 @@ def interview_html(questions, roadmaps):
 
 
 def projects_html(roadmaps):
+    def card(r, p):
+        pid = project_id(r["slug"], p)
+        return f'<article class="idea" id="{pid}" tabindex="-1" data-topic="{escape(r["topic"])}" data-level="{r["level"].lower()}" data-id="{pid}"><p>{escape(p)}</p><div class="idea-foot">{level_pill(r["level"])}<a href="../{r["slug"]}/">{escape(r["title"])}</a><label class="done"><input type="checkbox"><span>Built</span></label></div></article>'
+
     cards = "".join(
-        f'<article class="idea" data-topic="{escape(r["topic"])}" data-level="{r["level"].lower()}" data-id="{project_id(r["slug"], p)}"><p>{escape(p)}</p><div class="idea-foot">{level_pill(r["level"])}<a href="../{r["slug"]}/">{escape(r["title"])}</a><label class="done"><input type="checkbox"><span>Built</span></label></div></article>'
-        for i in range(max(len(r["projects"]) for r in roadmaps)) for r in roadmaps for p in r["projects"][i:i + 1])
+        card(r, r["projects"][i])
+        for i in range(max(len(r["projects"]) for r in roadmaps))
+        for r in roadmaps if i < len(r["projects"]))
     total = sum(len(r["projects"]) for r in roadmaps)
     levels = "".join(f'<option value="{lv.lower()}">{lv}</option>' for lv in LEVELS)
     counts = {t: sum(len(r["projects"]) for r in roadmaps if r["topic"] == t) for t in TOPICS}
