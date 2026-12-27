@@ -18,7 +18,8 @@
     {
       "title": "CNNs explained",
       "video": "YRhxdVk_sIs",
-      "why": "Filters and feature maps: how a convolution layer looks at an image."
+      "why": "Filters and feature maps: how a convolution layer looks at an image.",
+      "demo": "convolution"
     },
     {
       "title": "Build a CNN in PyTorch",

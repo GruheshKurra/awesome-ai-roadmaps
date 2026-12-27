@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import intro_errors, load, load_extras, prose_errors, readme, roadmap_md  # noqa: E402
 from core import PATHS, TOPICS, duration, extras_errors, prerequisites, project_id  # noqa: E402
-from pages import home_html, layout_map, plan_html, projects_html, roadmap_html  # noqa: E402
+from pages import demo_html, home_html, layout_map, plan_html, projects_html, roadmap_html  # noqa: E402
 
 
 class GitHubNavigationTest(unittest.TestCase):
@@ -49,6 +49,32 @@ class GitHubNavigationTest(unittest.TestCase):
                 self.assertEqual(parse_qs(urlsplit(href).query), {"goal": [self.goal(row)]})
                 self.assertEqual(re.findall(r'href="([\w-]+)/"', card), slugs)
                 self.assertIn(row.split("|")[-2].strip() + " of video", card)
+
+    def test_regression_example_is_reachable_and_returns_to_its_lesson(self):
+        args = self.routes, self.meta, self.upcoming, self.questions, self.demos
+        path = "playground/linear-regression/"
+        self.assertIn(path, readme(*args).split("## Pick a path")[0])
+        self.assertIn(path, home_html(*args).split('id="roadmaps"')[0])
+        topic = next(r for r in self.routes if r["slug"] == "machine-learning")
+        page = roadmap_html(topic, self.routes, self.meta, self.questions, self.demos)
+        lesson = page.split('data-id="7ArmBVF2dCs"', 1)[1].split("</li>")[0]
+        self.assertIn(f'href="../{path}"', lesson)
+        demo = next(d for d in self.demos if d["slug"] == "linear-regression")
+        step = next(i for i, s in enumerate(topic["steps"], 1) if s["video"] == "7ArmBVF2dCs")
+        self.assertIn(f'href="../../machine-learning/#step-{step}"', demo_html(demo, self.demos, self.routes))
+
+    def test_lesson_demos_belong_to_the_same_topic(self):
+        for r in self.routes:
+            related = {d["slug"]: d for d in self.demos if r["slug"] in d["roadmaps"]}
+            page = roadmap_html(r, self.routes, self.meta, self.questions, self.demos)
+            for i, step in enumerate(r["steps"], 1):
+                if "demo" in step:
+                    slug = step["demo"]
+                    self.assertIn(slug, related)
+                    lesson = page.split(f'id="step-{i}"', 1)[1].split("</li>")[0]
+                    self.assertIn(f'href="../playground/{slug}/"', lesson)
+                    demo = demo_html(related[slug], self.demos, self.routes)
+                    self.assertIn(f'href="../../{r["slug"]}/#step-{i}"', demo)
 
     def test_roadmaps_link_to_their_trackable_projects(self):
         catalogue = projects_html(self.routes)

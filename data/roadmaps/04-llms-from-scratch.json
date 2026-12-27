@@ -28,7 +28,8 @@
     {
       "title": "Attention, step by step",
       "video": "eMlx5fFNoYc",
-      "why": "How tokens pass information to each other, the transformer's core operation."
+      "why": "How tokens pass information to each other, the transformer's core operation.",
+      "demo": "attention"
     },
     {
       "title": "How LLMs store facts",
@@ -39,7 +40,8 @@
       "title": "Build a tokenizer",
       "video": "zduSFxRajkE",
       "why": "Many LLM quirks are tokenizer quirks. Build BPE yourself.",
-      "repo": "karpathy/minbpe"
+      "repo": "karpathy/minbpe",
+      "demo": "tokenizer"
     },
     {
       "title": "Build GPT from scratch",

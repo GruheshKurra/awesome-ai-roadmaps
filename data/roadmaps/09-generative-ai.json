@@ -34,7 +34,8 @@
       "title": "DDPM, animated",
       "video": "EhndHhIvWWw",
       "why": "The math of denoising diffusion, made visual.",
-      "repo": "huggingface/diffusion-models-class"
+      "repo": "huggingface/diffusion-models-class",
+      "demo": "diffusion"
     },
     {
       "title": "Diffusion from scratch",

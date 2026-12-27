@@ -13,7 +13,7 @@ Thanks for helping people learn AI. The easiest way to help is an [issue](https:
 
 Everything is generated from `data/`:
 
-- `data/roadmaps/NN-slug.json` holds one roadmap: title, level, tagline, prerequisites, steps (`title`, `video` ID, `why`, optional `repo`), and `projects`. `topic` places it on the skill map.
+- `data/roadmaps/NN-slug.json` holds one roadmap: title, level, tagline, prerequisites, steps (`title`, `video` ID, `why`, optional `repo` and `demo` slug from the same roadmap in `data/playground.json`), and `projects`. `topic` places it on the skill map.
 - `data/meta.json` holds video titles, channels, lengths, and repo stars. Don't edit it by hand.
 - `data/questions.json` holds the interview questions, and `data/playground.json` the text around each demo (the demos are in `site/assets/playground.js`).
 - `data/upcoming.json` lists the roadmaps planned next.

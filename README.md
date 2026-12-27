@@ -12,7 +12,9 @@
 
 <p align="center"><b>45 roadmaps · 570 videos · 188 GitHub repos · 135 projects · 64 interview questions</b></p>
 
-<p align="center"><a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/"><b>Explore all roadmaps</b></a> · <a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/">Try 8 interactive demos</a> · <a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/map/">See prerequisites</a></p>
+<p align="center"><a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/"><b>Explore all roadmaps</b></a> · <a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/">Try 9 interactive demos</a> · <a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/map/">See prerequisites</a></p>
+
+[Try linear regression](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/linear-regression/) — fit a line to five points, then see how one outlier changes it.
 
 ## Pick a path
 
@@ -35,7 +37,7 @@ Open a demo, change one setting and watch what happens. No installation or accou
 
 <a href="https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/"><img src=".github/assets/playground.gif" width="800" alt="A neural network separates a spiral, gradient descent finds a valley and diffusion turns noise into letters"></a>
 
-[Train a neural network](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/neural-network/) · [Gradient descent](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/gradient-descent/) · [Build a tokenizer](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/tokenizer/) · [Attention, by hand](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/attention/) · [Temperature, top-k and top-p](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/sampling/) · [Convolution filters](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/convolution/) · [K-means clustering](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/k-means/) · [Diffusion, in two dimensions](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/diffusion/)
+[Linear regression](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/linear-regression/) · [Train a neural network](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/neural-network/) · [Gradient descent](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/gradient-descent/) · [Build a tokenizer](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/tokenizer/) · [Attention, by hand](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/attention/) · [Temperature, top-k and top-p](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/sampling/) · [Convolution filters](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/convolution/) · [K-means clustering](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/k-means/) · [Diffusion, in two dimensions](https://gruheshkurra.github.io/awesome-ai-roadmaps/playground/diffusion/)
 
 [Find a project](projects.md) · [Practise interview questions](interview.md) · [Use flashcards](https://gruheshkurra.github.io/awesome-ai-roadmaps/interview/)
 
@@ -119,19 +121,19 @@ The most starred repositories in these roadmaps. Follow the links to see where e
 
 | Repo | Stars | Used in |
 | --- | ---: | --- |
-| [ollama/ollama](https://github.com/ollama/ollama) | ★ 191.4k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 153.1k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 140.7k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
-| [openai/whisper](https://github.com/openai/whisper) | ★ 115.6k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 110.5k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 99.6k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
+| [ollama/ollama](https://github.com/ollama/ollama) | ★ 191.5k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 153.2k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 140.9k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
+| [openai/whisper](https://github.com/openai/whisper) | ★ 115.8k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 110.6k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 99.7k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 93.2k | [AI Agents & MCP](roadmaps/ai-agents.md) |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 93k | [Machine Learning](roadmaps/machine-learning.md) |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 85.2k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 93.1k | [Machine Learning](roadmaps/machine-learning.md) |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 85.4k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 81k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [docling-project/docling](https://github.com/docling-project/docling) | ★ 72.4k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
+| [docling-project/docling](https://github.com/docling-project/docling) | ★ 72.5k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | ★ 66.8k | [Self-Driving Cars & Autonomous Systems](roadmaps/self-driving-cars-and-autonomous-systems.md) |
-| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 65.9k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 66k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
 | [karpathy/nanochat](https://github.com/karpathy/nanochat) | ★ 61.6k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | ★ 55.3k | [Computer Vision](roadmaps/computer-vision.md) |
 

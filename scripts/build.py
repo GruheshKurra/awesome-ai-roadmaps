@@ -54,6 +54,8 @@ def readme(roadmaps, meta, upcoming, questions, demos):
         f'<a href="{SITE_URL}/playground/">Try {len(demos)} interactive demos</a> · '
         f'<a href="{SITE_URL}/map/">See prerequisites</a></p>',
         "",
+        f"[Try linear regression]({SITE_URL}/playground/linear-regression/) — fit a line to five points, then see how one outlier changes it.",
+        "",
         "## Pick a path",
         "",
         "Choose a weekly plan to adjust your pace, copy a checklist or export a calendar. "

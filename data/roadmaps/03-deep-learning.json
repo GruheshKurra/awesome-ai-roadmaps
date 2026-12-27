@@ -45,7 +45,8 @@
     {
       "title": "Multilayer perceptrons",
       "video": "TCH_1BHY58I",
-      "why": "Embeddings, hidden layers, and training splits done properly."
+      "why": "Embeddings, hidden layers, and training splits done properly.",
+      "demo": "neural-network"
     },
     {
       "title": "Activations, gradients, BatchNorm",

@@ -238,7 +238,7 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
     first = roadmaps[0]
     peek = "".join(f'<li><img src="{thumb(st["video"])}" alt="" loading="lazy" width="96" height="54"><span class="peek-title">{escape(st["title"])}</span><span class="muted peek-dur">{duration(meta["videos"][st["video"]]["seconds"])}</span></li>' for st in first["steps"][:5])
     faq = [
-        ("How can I learn AI for free?", f"Pick a roadmap and watch its videos in order. All {len(roadmaps)} roadmaps are made of free YouTube videos and open-source GitHub repos, with no sign-up, paywall, or trial."),
+        ("How can I learn AI for free?", "Each roadmap links to free videos. The interactive demos run in your browser without an account. Some optional coding exercises require an account or rented GPUs. Check the prerequisites on each roadmap."),
         ("Where should a complete beginner start?", f"Start with {first['title']} ({duration(first['seconds'])} of video), then Machine Learning and Deep Learning. After that, choose a roadmap for what you want to build: LLMs, agents, computer vision, generative AI, or deployment."),
         ("How long does each roadmap take?", f"Between {duration(min(r['seconds'] for r in roadmaps))} and {duration(max(r['seconds'] for r in roadmaps))} of video, {total_hours(seconds)} hours in total. Plan for about twice that if you code along and build one of the projects at the end of each roadmap."),
         ("Do I need an account to track my progress?", "No. Tick off each step as you finish it. Your progress is saved in your browser, and nothing is sent anywhere."),
@@ -249,7 +249,7 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
 <section class="hero">
   <div class="hero-copy">
     <h1>Learn AI from free YouTube videos, in a sensible order.</h1>
-    <p class="lead"><a href="#paths">Pick a path</a> and set your weekly hours. Each step has one video and, where it helps, a GitHub repo to code along with. Tick off steps to save your progress in this browser.</p>
+    <p class="lead"><a href="#paths">Pick a path</a> and set your weekly hours. Or <a href="playground/linear-regression/">try linear regression</a> by fitting a line to five points. Tick off steps to save your progress in this browser.</p>
     <a class="resume" id="resume" href="#roadmaps" hidden>
       <span class="resume-kicker">Continue learning</span>
       <strong class="resume-title"></strong>
@@ -311,12 +311,17 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
 
 def roadmap_html(r, roadmaps, meta, questions, demos):
     steps = []
+    demo_titles = {d["slug"]: d["title"] for d in demos if r["slug"] in d["roadmaps"]}
     for i, step in enumerate(r["steps"], 1):
         v = meta["videos"][step["video"]]
+        demo = step.get("demo")
+        exercise = (f'<a class="btn small" href="../playground/{demo}/">Demo · {escape(demo_titles[demo])} →</a>'
+                    if demo else "")
         repo = ""
         if step.get("repo"):
             m = meta["repos"][step["repo"]]
             repo = f'<a class="repo-chip" href="https://github.com/{step["repo"]}" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg>{escape(step["repo"])}<span>★ {stars(m["stars"])}</span></a>'
+        actions = f'<div class="btn-row">{repo}{exercise}</div>' if exercise else repo
         steps.append(f"""<li class="step" id="step-{i}" data-id="{step['video']}">
   <a class="thumb" href="{yt(step['video'])}" target="_blank" rel="noopener" aria-label="Watch {escape(v['title'])} on YouTube">
     <img src="{thumb(step['video'])}" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><span class="dur">{duration(v['seconds'])}</span>
@@ -328,7 +333,7 @@ def roadmap_html(r, roadmaps, meta, questions, demos):
     <p class="why">{escape(step['why'])}</p>
     <a class="vtitle" href="{yt(step['video'])}" target="_blank" rel="noopener">{escape(v['title'])}</a>
     <p class="channel muted">{escape(v['channel'])}</p>
-    {repo}
+    {actions}
   </div>
 </li>""")
     projects = "".join(
@@ -414,7 +419,14 @@ def playground_html(demos):
 def demo_html(d, demos, roadmaps):
     by_slug = {r["slug"]: r for r in roadmaps}
     tips = "".join(f"<li>{escape(t)}</li>" for t in d["try"])
-    learn = "".join(f'<a class="next" href="../../{s}/"><strong>{escape(by_slug[s]["title"])} →</strong><span class="muted">{escape(by_slug[s]["tagline"])}</span></a>' for s in d["roadmaps"])
+    learn = ""
+    for slug in d["roadmaps"]:
+        topic = by_slug[slug]
+        step = next((i for i, s in enumerate(topic["steps"], 1) if s.get("demo") == d["slug"]), None)
+        target = f"#step-{step}" if step else ""
+        label = f" · Step {step}" if step else ""
+        learn += (f'<a class="next" href="../../{slug}/{target}"><strong>{escape(topic["title"])}{label} →</strong>'
+                  f'<span class="muted">{escape(topic["tagline"])}</span></a>')
     others = "".join(f'<a href="../{o["slug"]}/">{escape(o["title"])}</a>' for o in demos if o is not d)
     body = f"""<main>
 <section class="page-head">
@@ -573,7 +585,7 @@ def write_pages(site, roadmaps, meta, upcoming, questions, demos):
 
 
 def llms_txt(roadmaps, questions, demos):
-    lines = [f"# AI Roadmaps\n\n> {TAGLINE} Free, video-first learning paths: each step is one YouTube video plus a GitHub repo to code along with.\n\n## Roadmaps\n"]
+    lines = [f"# AI Roadmaps\n\n> {TAGLINE} Free, video-first learning paths: each step has one YouTube video. Selected lessons include code repositories or interactive demos.\n\n## Roadmaps\n"]
     lines += [f"- [{r['title']}]({SITE_URL}/{r['slug']}/): {r['level']}, {len(r['steps'])} steps, {duration(r['seconds'])} of video. {r['tagline']}" for r in roadmaps]
     lines += ["\n## Interactive demos\n"] + [f"- [{d['title']}]({SITE_URL}/playground/{d['slug']}/): {d['tagline']}" for d in demos]
     lines += [f"\n## Tools\n\n- [Interview questions]({SITE_URL}/interview/): {len(questions)} AI and machine learning questions with short answers.\n- [Project ideas]({SITE_URL}/projects/): small AI projects by topic and level.\n- [Skill map]({SITE_URL}/map/): what to learn first and what it opens up.\n- [Study planner]({SITE_URL}/plan/): turns a roadmap into a weekly schedule."]

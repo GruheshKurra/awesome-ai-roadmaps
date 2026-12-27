@@ -26,13 +26,18 @@
     return node;
   };
   const button = (label, onclick, cls = 'btn small') => h('button', { type: 'button', class: cls, onclick }, label);
+  let sliderId = 0;
   const slider = (label, min, max, step, value, oninput, show = v => v) => {
-    const out = h('output', {}, String(show(value)));
-    const input = h('input', { type: 'range', min, max, step });
-    input.value = value;
-    input.addEventListener('input', () => { out.textContent = show(+input.value); oninput(+input.value); });
-    const row = h('label', { class: 'ctl' }, h('span', {}, label), out, input);
-    row.set = v => { input.value = v; out.textContent = show(+input.value); };
+    const out = h('output', { id: 'slider-value-' + ++sliderId });
+    const input = h('input', { type: 'range', min, max, step, 'aria-label': label, 'aria-describedby': out.id });
+    const row = h('div', { class: 'ctl' }, h('span', {}, label), out, input);
+    const display = v => {
+      out.textContent = show(v);
+      input.setAttribute('aria-valuetext', out.textContent);
+    };
+    input.addEventListener('input', () => { display(+input.value); oninput(+input.value); });
+    row.set = v => { input.value = v; display(v); };
+    row.set(value);
     return row;
   };
   const choice = (label, options, value, onpick) => {
@@ -97,6 +102,84 @@
   };
   const layout = (root, stage, controls) => {
     root.replaceChildren(h('div', { class: 'demo-stage' }, ...stage), h('div', { class: 'demo-controls' }, ...controls));
+  };
+
+  // ---------- linear regression ----------
+  const regression = root => {
+    const { el, ctx } = board(640, 360, 'Observed points and the prediction line. Values are in the table below.');
+    const ys = [2, 5, 5, 7, 11]; // x is the index of each observation.
+    const stats = h('p', { class: 'demo-stats', role: 'status' });
+    const rows = h('tbody');
+    const table = h('table', { class: 'att-table' },
+      h('thead', {}, h('tr', {}, ...['x', 'y', 'Prediction', 'Error²'].map(t => h('th', { scope: 'col' }, t)))), rows);
+    const slope = slider('Slope', 0, 2.5, .1, 1, () => draw());
+    const intercept = slider('Intercept', 0, 4, .1, 2, () => draw());
+    const outlier = toggle('Move the last point from 11 to 3', false, on => { ys[4] = on ? 3 : 11; draw(); });
+    const fit = () => {
+      // Least squares for equally spaced x values 0 to 4.
+      const meanY = ys.reduce((a, b) => a + b) / ys.length;
+      const meanX = (ys.length - 1) / 2;
+      const m = ys.reduce((sum, y, x) => sum + (x - meanX) * (y - meanY), 0)
+              / ys.reduce((sum, y, x) => sum + (x - meanX) ** 2, 0);
+      slope.set(+m.toFixed(1));
+      intercept.set(+(meanY - m * meanX).toFixed(1));
+      draw();
+    };
+    const reset = () => {
+      outlier.querySelector('input').checked = false;
+      ys[4] = 11;
+      slope.set(1);
+      intercept.set(2);
+      draw();
+    };
+    const X = x => 60 + 134 * x;
+    const Y = y => 312 - 20 * y;
+    const line = (x, y, u, v, color, width) => {
+      ctx.beginPath();
+      ctx.moveTo(X(x), Y(y));
+      ctx.lineTo(X(u), Y(v));
+      ctx.lineWidth = width;
+      ctx.strokeStyle = css(color);
+      ctx.stroke();
+    };
+    const draw = () => {
+      const m = +slope.querySelector('input').value, b = +intercept.querySelector('input').value;
+      ctx.fillStyle = css('--surface');
+      ctx.fillRect(0, 0, 640, 360);
+      ctx.font = '600 23px system-ui';
+      ctx.fillStyle = css('--muted');
+      ctx.textAlign = 'right';
+      for (let y = 0; y <= 14; y += 2) {
+        line(0, y, 4, y, '--line', 2);
+        ctx.fillText(y, 42, Y(y) + 8);
+      }
+      ctx.textAlign = 'center';
+      ctx.fillText('y', X(0), 22);
+      ctx.fillText('x', 625, Y(0) + 8);
+      line(0, b, 4, m * 4 + b, '--accent-text', 5);
+      let sum = 0;
+      rows.replaceChildren();
+      ys.forEach((y, x) => {
+        const prediction = m * x + b, square = (y - prediction) ** 2;
+        sum += square;
+        ctx.fillStyle = css('--muted');
+        ctx.fillText(x, X(x), 345);
+        ctx.setLineDash([6, 4]);
+        line(x, y, x, prediction, '--ink', 3);
+        ctx.setLineDash([]);
+        dot(ctx, X(x), Y(y), 10, css('--class-b'), css('--ink'));
+        rows.append(h('tr', {}, ...[x, y, prediction.toFixed(1), square.toFixed(2)].map(v => h('td', {}, String(v)))));
+      });
+      const equation = m === 0 ? String(b) : (m === 1 ? 'x' : m + 'x') + (b ? ' + ' + b : '');
+      stats.textContent = 'y = ' + equation + ' · Mean squared error: ' + (sum / ys.length).toFixed(2);
+    };
+    layout(root, [el, stats, h('details', { class: 'predictions' }, h('summary', {}, 'Check the five predictions'), table)], [
+      slope, intercept, outlier,
+      h('div', { class: 'btn-row' }, button('Best fit', fit, 'btn primary small'), button('Reset', reset)),
+      h('p', { class: 'muted small-text' }, 'The dots are observations. The line gives your predictions. Shorten the dashed gaps to reduce the error.'),
+    ]);
+    draw();
+    onTheme(draw);
   };
 
   // ---------- neural network ----------
@@ -636,6 +719,6 @@
     onTheme(draw);
   };
 
-  const demos = { 'neural-network': network, 'gradient-descent': descent, tokenizer, attention, sampling, convolution, 'k-means': kmeans, diffusion };
+  const demos = { 'linear-regression': regression, 'neural-network': network, 'gradient-descent': descent, tokenizer, attention, sampling, convolution, 'k-means': kmeans, diffusion };
   document.querySelectorAll('[data-demo]').forEach(root => demos[root.dataset.demo]?.(root));
 })();

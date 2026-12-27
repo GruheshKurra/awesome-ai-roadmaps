@@ -19,12 +19,14 @@
     {
       "title": "Linear regression",
       "video": "7ArmBVF2dCs",
-      "why": "The simplest model, and the one everything else gets compared to."
+      "why": "Fit a straight line by minimising the squared gaps between predictions and observations.",
+      "demo": "linear-regression"
     },
     {
       "title": "Gradient descent",
       "video": "sDv4f4s2SB8",
-      "why": "How models actually learn, step by step."
+      "why": "How models actually learn, step by step.",
+      "demo": "gradient-descent"
     },
     {
       "title": "Logistic regression",
@@ -39,7 +41,7 @@
     {
       "title": "The confusion matrix",
       "video": "Kdsp6soqA7o",
-      "why": "Accuracy lies. Precision and recall don't."
+      "why": "Count false positives and false negatives to see which errors accuracy can hide."
     },
     {
       "title": "ROC and AUC",
@@ -69,7 +71,8 @@
     {
       "title": "K-means clustering",
       "video": "4b5d3muPQmA",
-      "why": "Find groups in data with no labels."
+      "why": "Find groups in data with no labels.",
+      "demo": "k-means"
     },
     {
       "title": "PCA",

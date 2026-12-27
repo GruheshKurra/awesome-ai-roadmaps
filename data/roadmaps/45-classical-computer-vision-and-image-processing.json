@@ -22,7 +22,8 @@
     {
       "title": "Linear image filters and convolution",
       "video": "-LD9MxBUFQo",
-      "why": "Convolution with a small kernel, from box filters to Gaussian smoothing."
+      "why": "Convolution with a small kernel, from box filters to Gaussian smoothing.",
+      "demo": "convolution"
     },
     {
       "title": "Finding edges with the Sobel operator",

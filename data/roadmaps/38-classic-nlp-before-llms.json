@@ -16,7 +16,8 @@
     {
       "title": "Text tokenization",
       "video": "LZFriJ85BfM",
-      "why": "Split raw text into tokens and see why the choices matter."
+      "why": "Split raw text into tokens and see why the choices matter.",
+      "demo": "tokenizer"
     },
     {
       "title": "Stemming and lemmatization",
