@@ -188,9 +188,10 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
     cards = []
     for r in roadmaps:
         thumbs = "".join(f'<img src="{thumb(s["video"])}" alt="" loading="lazy">' for s in r["steps"][:3])
-        search = " ".join([r["title"], r["tagline"], r["level"]] + [s["title"] for s in r["steps"]]).lower()
+        search = " ".join([r["title"], r["tagline"], r["level"]]).lower()
+        lessons = json.dumps([s["title"] for s in r["steps"]], ensure_ascii=False)
         ids = " ".join(s["video"] for s in r["steps"])
-        cards.append(f"""<a class="card" href="{r['slug']}/" data-slug="{r['slug']}" data-level="{r['level'].lower()}" data-added="{r['added']}" data-total="{len(r['steps'])}" data-ids="{ids}" data-search="{escape(search)}">
+        cards.append(f"""<a class="card" href="{r['slug']}/" data-slug="{r['slug']}" data-level="{r['level'].lower()}" data-added="{r['added']}" data-total="{len(r['steps'])}" data-ids="{ids}" data-search="{escape(search)}" data-lessons="{escape(lessons)}">
   <div class="mosaic">{thumbs}<span class="num">{r['order']:02d}</span></div>
   <div class="card-body">
     <div class="pills"><span class="pill level-{r['level'].lower()}">{r['level']}</span><span class="pill new" hidden>New</span><span class="muted">{len(r['steps'])} steps · {duration(r['seconds'])}</span></div>
@@ -269,10 +270,16 @@ def home_html(roadmaps, meta, upcoming, questions, demos):
 <section id="roadmaps" class="section">
   <div class="section-head">
     <h2>Roadmaps</h2>
-    <label class="search"><span class="visually-hidden">Search roadmaps</span><input type="search" id="search" placeholder="Search: transformers, RAG, YOLO, CUDA…" autocomplete="off"></label>
+    <label class="search"><span class="visually-hidden">Search roadmaps and lessons</span><input type="search" id="search" placeholder="Search roadmaps and lessons…" autocomplete="off"></label>
   </div>
   <div class="chips" role="group" aria-label="Filter by level">{chips}</div>
   <p class="recent muted">Recently added: {latest}</p>
+  <div class="visually-hidden" id="search-status" role="status"></div>
+  <div id="lesson-results" hidden>
+    <h3>Jump to a lesson</h3>
+    <div id="lesson-links"></div>
+    <details hidden><summary></summary><div></div></details>
+  </div>
   <div class="grid" id="grid">
 {''.join(cards)}
   </div>

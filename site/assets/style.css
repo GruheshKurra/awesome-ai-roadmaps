@@ -184,6 +184,21 @@ h1 { font-size: clamp(32px, 4.6vw, 50px); line-height: 1.1; letter-spacing: -.02
 .recent a { color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
 .recent a:hover { text-decoration-thickness: 2px; }
 
+/* Search shortcuts */
+#lesson-results {
+  margin-bottom: 24px; padding: 16px 20px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius); overflow-wrap: anywhere;
+}
+#lesson-results h3 { font-size: 16px; margin: 0 0 8px; }
+#lesson-results a {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--line); text-decoration: none;
+}
+#lesson-results strong { text-decoration: underline; text-underline-offset: 3px; }
+#lesson-results a:hover strong { color: var(--accent-text); }
+#lesson-results span { font-size: 14px; }
+#lesson-results summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
+
 /* Roadmap cards */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
 .card {

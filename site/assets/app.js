@@ -67,24 +67,63 @@
   }
   const search = document.getElementById('search');
   if (search) {
-    const cards = [...document.querySelectorAll('.card')];
+    const cards = [...document.querySelectorAll('.card')].map(card => {
+      const lessons = JSON.parse(card.dataset.lessons);
+      const text = card.dataset.search + ' ' + lessons.join(' ').toLowerCase();
+      return { card, lessons, text };
+    });
+    const results = document.getElementById('lesson-results');
+    const links = document.getElementById('lesson-links');
+    const more = results.querySelector('details');
+    const status = document.getElementById('search-status');
     const chips = [...document.querySelectorAll('.chip')];
     const empty = document.getElementById('empty');
     const recent = document.querySelector('.recent');
     let level = 'all';
     const apply = () => {
       const terms = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const query = terms.join(' ');
+      const matches = text => terms.every(t => text.includes(t));
+      const hits = [];
       let shown = 0;
-      cards.forEach(card => {
-        const hit = (level === 'all' || card.dataset.level === level) && terms.every(t => card.dataset.search.includes(t));
-        card.hidden = !hit;
-        shown += hit;
+      cards.forEach(({ card, lessons, text }) => {
+        card.hidden = (level !== 'all' && card.dataset.level !== level) || !matches(text);
+        if (card.hidden) return;
+        shown++;
+        if (query.length < 2) return;
+        lessons.forEach((title, i) => {
+          const name = title.toLowerCase();
+          if (matches(name)) hits.push({ card, title, step: i + 1, exact: name === query });
+        });
       });
+      // Prefer exact titles, then keep the curriculum order.
+      hits.sort((a, b) => b.exact - a.exact);
+      const lessons = hits.map(({ card, title, step }) => {
+        const link = document.createElement('a');
+        link.href = card.href + '#step-' + step;
+        const label = document.createElement('strong');
+        label.textContent = title;
+        const context = document.createElement('span');
+        context.className = 'muted';
+        context.textContent = 'Step ' + step + ' · ' + card.querySelector('h3').textContent;
+        link.append(label, context);
+        return link;
+      });
+      const limit = 4;
+      links.replaceChildren(...lessons.slice(0, limit));
+      more.open = false;
+      more.hidden = lessons.length <= limit;
+      more.querySelector('summary').textContent = 'Show all ' + lessons.length + ' lessons';
+      more.querySelector('div').replaceChildren(...lessons.slice(limit));
+      results.hidden = !lessons.length;
+      status.textContent = shown + (shown === 1 ? ' roadmap' : ' roadmaps') +
+        (lessons.length ? ', ' + lessons.length + (lessons.length === 1 ? ' lesson' : ' lessons') : '');
       empty.hidden = shown > 0;
       // The recently added links ignore the filters, so only show them on the full list.
       if (recent) recent.hidden = level !== 'all' || terms.length > 0;
     };
     search.addEventListener('input', apply);
+    addEventListener('pageshow', e => { if (!e.persisted && search.value) apply(); });
     chips.forEach(chip => chip.addEventListener('click', () => {
       level = chip.dataset.level;
       chips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
