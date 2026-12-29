@@ -568,12 +568,92 @@ def site_data(roadmaps, meta):
     }
 
 
+# Bookmarks from the previous catalogue. Use lesson names so reordering a
+# roadmap cannot silently send someone to a different step.
+TRACK_SNAPSHOT = "5c86f784ee0d7f75ed54814bea03c292052281af"
+OLD_TRACKS = {
+    "agents-tooling": ("Agents & Tooling", ["ai-agents"]),
+    "ai-tools": ("AI Tools", ["ai-engineering#How to actually use LLMs", "ai-engineering#Run models locally", "ai-agents#What is MCP?"]),
+    "become-ml-engineer": ("ML Engineering Project", [
+        "machine-learning#Scikit-learn in practice", "deploy-and-scale#Track experiments with MLflow",
+        "deploy-and-scale#Serve a model with FastAPI"]),
+    "become-researcher": ("ML Research Practice", ["machine-learning#Cross-validation", "evaluation-and-benchmarking-for-llms#Error analysis", "deploy-and-scale#Track experiments with MLflow"]),
+    "build-deepseek-v3": ("DeepSeek-V3 Architecture", ["mixture-of-experts-and-efficient-llm-architectures#DeepSeek-V3, putting it together", "llms-from-scratch#Multi-head latent attention"]),
+    "causal-ml": ("Causal ML", ["causal-inference-and-causal-ml"]),
+    "coding-agents": ("Coding Agents", ["ai-agents#Context engineering for agents", "ai-agents#Evaluate agents"]),
+    "compression": ("Model Compression", ["tinyml-and-edge-ai#Pruning and sparsity", "tinyml-and-edge-ai#int8 quantization", "tinyml-and-edge-ai#Knowledge distillation"]),
+    "computer-vision": ("Computer Vision", ["computer-vision"]),
+    "data-centric": ("Data-Centric AI", ["synthetic-data-and-data-centric-ai"]),
+    "deep-learning": ("Deep Learning", ["deep-learning"]),
+    "distributed-training": ("Distributed Training", ["deploy-and-scale#Sharded training with FSDP", "mixture-of-experts-and-efficient-llm-architectures#Expert parallelism"]),
+    "embodied-ai": ("Embodied AI", ["robotics-and-embodied-ai"]),
+    "eval-harnesses": ("Eval Harnesses", ["evaluation-and-benchmarking-for-llms"]),
+    "evals-safety": ("Evals & Safety", ["ai-safety-and-alignment", "evaluation-and-benchmarking-for-llms"]),
+    "fine-tuning": ("Fine-Tuning", ["fine-tuning"]),
+    "from-scratch": ("From Scratch", ["deep-learning#Build an autograd engine", "llms-from-scratch"]),
+    "generative-models": ("Generative Models", ["generative-ai"]),
+    "gpu-systems": ("GPU Systems", ["gpu-programming-and-cuda"]),
+    "graph-ml": ("Graph ML", ["graph-neural-networks"]),
+    "inference-serving": ("Inference & Serving", ["deploy-and-scale"]),
+    "interpretability": ("Interpretability", ["explainable-ml-shap-lime-and-model-debugging", "interpretability"]),
+    "llms": ("LLMs", ["llms-from-scratch", "fine-tuning#RLHF"]),
+    "math-for-ml": ("Math for ML", ["foundations#Vectors", "math-for-ml-deeper"]),
+    "ml-basics": ("ML Basics", ["machine-learning"]),
+    "mlops": ("MLOps", ["deploy-and-scale#MLOps explained", "data-engineering-for-ai#Version data with DVC", "deploy-and-scale#Monitor models for drift"]),
+    "multimodal": ("Multimodal", ["multimodal-and-vision-language-models"]),
+    "nlp": ("Learn NLP", ["classic-nlp-before-llms", "llms-from-scratch#Transformers, visually"]),
+    "prompt-context": ("Prompting & Context", ["ai-engineering#Prompting 101", "ai-engineering#Context engineering"]),
+    "python-for-ml": ("Python for ML", ["foundations"]),
+    "rag": ("RAG", ["ai-engineering#What is RAG?", "ai-engineering#RAG from scratch", "evaluation-and-benchmarking-for-llms#Evaluate RAG"]),
+    "recsys": ("Recommender Systems", ["recommender-systems"]),
+    "reinforcement-learning": ("Reinforcement Learning", ["reinforcement-learning"]),
+    "speech-audio": ("Speech & Audio", ["speech-and-audio-ai"]),
+    "time-series": ("Time Series", ["time-series-and-forecasting"]),
+}
+
+
+def old_track_pages(roadmaps):
+    by_slug = {r["slug"]: r for r in roadmaps}
+
+    def card(target):
+        slug, _, lesson = target.partition("#")
+        r = by_slug[slug]
+        href = f"../../{slug}/"
+        if lesson:
+            number = [s["title"] for s in r["steps"]].index(lesson) + 1
+            href += f"#step-{number}"
+            detail = f'{r["title"]} · Step {number}'
+        else:
+            detail = f'{r["level"]} · {len(r["steps"])} steps · {duration(r["seconds"])} of video'
+        return (f'<a class="next" href="{href}"><strong>{escape(lesson or r["title"])}&nbsp;→</strong>'
+                f'<span class="muted">{escape(detail)}</span></a>')
+
+    files = {}
+    for slug, (title, targets) in OLD_TRACKS.items():
+        path = f"tracks/{slug}/"
+        archive = f"{REPO_URL}/blob/{TRACK_SNAPSHOT}/{path}README.md"
+        body = f"""<main>
+<section class="rm-hero">
+  <a class="back muted" href="../../#roadmaps">← All roadmaps</a>
+  <h1>{escape(title)}</h1>
+  <p class="lead">This track has moved. Pick up the topic in the current roadmaps or open the original outline.</p>
+  <div class="next-wrap">{''.join(card(target) for target in targets)}</div>
+  <p><a href="{archive}">View the original track on GitHub</a> <span class="muted">· October 2026 archive</span></p>
+</section>
+</main>"""
+        files[path + "index.html"] = page(f"{title} | Previous AI Roadmaps track",
+                                          f"Current learning options and the original {title} outline.",
+                                          body, path, depth=2, index=False)
+    return files
+
+
 def write_pages(site, roadmaps, meta, upcoming, questions, demos):
     """Write every page except the sitemap and return the paths search engines should index."""
     files = {"index.html": home_html(roadmaps, meta, upcoming, questions, demos)}
     files.update({f"{r['slug']}/index.html": roadmap_html(r, roadmaps, meta, questions, demos) for r in roadmaps})
     files["playground/index.html"] = playground_html(demos)
     files.update({f"playground/{d['slug']}/index.html": demo_html(d, demos, roadmaps) for d in demos})
+    files.update(old_track_pages(roadmaps))
     files["map/index.html"] = map_html(roadmaps)
     files["interview/index.html"] = interview_html(questions, roadmaps)
     files["projects/index.html"] = projects_html(roadmaps)

@@ -121,16 +121,16 @@ The most starred repositories in these roadmaps. Follow the links to see where e
 
 | Repo | Stars | Used in |
 | --- | ---: | --- |
-| [ollama/ollama](https://github.com/ollama/ollama) | ★ 191.6k | [AI Engineering](roadmaps/ai-engineering.md) |
-| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 153.4k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 141k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
-| [openai/whisper](https://github.com/openai/whisper) | ★ 116.4k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 110.6k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 99.7k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
+| [ollama/ollama](https://github.com/ollama/ollama) | ★ 191.8k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ★ 153.7k | [Generative AI: Images & Video](roadmaps/generative-ai.md) |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ★ 141.1k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md), [TinyML & Edge AI](roadmaps/tinyml-and-edge-ai.md) |
+| [openai/whisper](https://github.com/openai/whisper) | ★ 116.7k | [Speech & Audio AI](roadmaps/speech-and-audio-ai.md) |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ★ 110.7k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | ★ 99.8k | [Run, Serve & Scale AI](roadmaps/deploy-and-scale.md) |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | ★ 93.3k | [AI Agents & MCP](roadmaps/ai-agents.md) |
 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | ★ 93.1k | [Machine Learning](roadmaps/machine-learning.md) |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 85.5k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 81k | [AI Engineering](roadmaps/ai-engineering.md) |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | ★ 85.6k | [Fine-Tuning & Reasoning Models](roadmaps/fine-tuning.md) |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ★ 81.1k | [AI Engineering](roadmaps/ai-engineering.md) |
 | [docling-project/docling](https://github.com/docling-project/docling) | ★ 72.5k | [Document AI & OCR](roadmaps/document-ai-and-ocr.md) |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | ★ 66.9k | [Self-Driving Cars & Autonomous Systems](roadmaps/self-driving-cars-and-autonomous-systems.md) |
 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | ★ 66k | [LLMs from Scratch](roadmaps/llms-from-scratch.md) |

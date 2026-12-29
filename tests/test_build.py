@@ -4,12 +4,13 @@ from html import unescape
 import sys
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build import intro_errors, load, load_extras, prose_errors, readme, roadmap_md  # noqa: E402
 from core import PATHS, TOPICS, duration, extras_errors, prerequisites, project_id  # noqa: E402
-from pages import demo_html, home_html, layout_map, plan_html, projects_html, roadmap_html  # noqa: E402
+from pages import demo_html, home_html, layout_map, plan_html, projects_html, roadmap_html, write_pages  # noqa: E402
 
 
 class GitHubNavigationTest(unittest.TestCase):
@@ -51,6 +52,31 @@ class GitHubNavigationTest(unittest.TestCase):
                 self.assertEqual(parse_qs(urlsplit(href).query), {"goal": [self.goal(row)]})
                 self.assertEqual(re.findall(r'href="([\w-]+)/"', card), slugs)
                 self.assertIn(row.split("|")[-2].strip() + " of video", card)
+
+    def test_old_tracks_offer_current_lessons_and_original_outline(self):
+        with TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            indexed = write_pages(site, self.routes, self.meta, self.upcoming, self.questions, self.demos)
+            tracks = list(site.glob("tracks/*/index.html"))
+            self.assertEqual(len(tracks), 35)
+            for path in tracks:
+                slug = path.parent.name
+                with self.subTest(track=slug):
+                    doc = path.read_text()
+                    self.assertNotIn(f"tracks/{slug}/", indexed)
+                    self.assertIn('<meta name="robots" content="noindex">', doc)
+                    self.assertIn(f'/tracks/{slug}/README.md"', doc)
+                    targets = re.findall(r'class="next" href="\.\./\.\./([\w-]+)/(#step-\d+)?"', doc)
+                    self.assertTrue(targets)
+                    self.assertEqual(len(targets), doc.count('class="next"'))
+                    for roadmap, fragment in targets:
+                        dest = (site / roadmap / "index.html").read_text()
+                        if fragment:
+                            self.assertIn(f'id="{fragment[1:]}"', dest)
+            project = (site / "tracks/become-ml-engineer/index.html").read_text()
+            self.assertIn("Scikit-learn in practice", project)
+            self.assertIn("Track experiments with MLflow", project)
+            self.assertIn("Serve a model with FastAPI", project)
 
     def test_search_lessons_follow_roadmap_anchor_order(self):
         home = home_html(self.routes, self.meta, self.upcoming, self.questions, self.demos)
