@@ -13,12 +13,12 @@
     {
       "title": "Python from zero",
       "video": "K5KVEU3aaeQ",
-      "why": "Variables, strings, conditions, loops and functions; this course stops before lists and classes."
+      "why": "Learn variables, strings, conditions, loops and functions. The course stops before lists and classes. To track study time, start at 0 and use a loop to add 15 minutes four times. Print the total after the loop. You should see 60 once."
     },
     {
       "title": "NumPy arrays",
       "video": "QUT1VHiLmmI",
-      "why": "Every ML library speaks NumPy. Learn arrays, slicing, and broadcasting.",
+      "why": "Learn arrays, slicing and broadcasting. Now vary the study sessions. Make a NumPy array named sessions with 10, 15, 15 and 20 minutes. Call sessions.sum() and sessions.mean() without a loop. Check for 60 minutes total and 15 per session.",
       "repo": "rougier/numpy-100"
     },
     {
